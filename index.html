@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flora'Val, fleuriste à Baâlon</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/fav-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="img/fav-512.png">
+<link rel="apple-touch-icon" href="img/fav-180.png">
+<meta name="theme-color" content="#f8e9ea">
+<meta name="description" content="Flora'Val, artisan fleuriste à Baâlon (55700) : bouquets, mariages, deuil, compositions et plantes. Livraison dans un rayon de 25 km, Belgique comprise. Partenaire Florajet.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Flora'Val">
+<meta property="og:title" content="Flora'Val · Artisan fleuriste à Baâlon">
+<meta property="og:description" content="Bouquets, mariages, deuil, compositions et plantes. Livraison autour de Baâlon, Belgique comprise.">
+<meta property="og:image" content="img/og-floraval.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Layout: maison de fleurs haut de gamme — grands blancs, filets dorés, arches, rose poudré en fond de sections ; menu à déroulants, pages routées par #ancre */
+  --white: #fffdfc;
+  --blush: #f8e9ea;
+  --rose: #ecc9cd;
+  --gold: #b08d57;
+  --gold-soft: #d9c39a;
+  --ink: #3b2f30;
+  --muted: #7a6a6b;
+  --font-display: "Cormorant Garamond", "Didot", Georgia, serif;
+  --font-body: "Jost", "Helvetica Neue", Arial, sans-serif;
+  --font-sign: "Great Vibes", "Snell Roundhand", cursive;
+  --rose-ink: #a85d6e;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--white); color: var(--ink);
+  font-family: var(--font-body); font-weight: 300; font-size: 17px; line-height: 1.75;
+}
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 1px solid var(--gold); outline-offset: 4px; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 300; line-height: 1.1; text-wrap: balance; margin: 0; }
+h2 em, h1 em { font-style: italic; color: var(--gold); font-weight: 300; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.eyebrow {
+  font-weight: 400; font-size: 0.72rem; letter-spacing: 0.32em; text-transform: uppercase; color: var(--gold);
+  display: inline-flex; align-items: center; gap: 14px; margin: 0 0 18px;
+}
+.eyebrow::before { content: ""; width: 36px; height: 1px; background: var(--gold); }
+.rule { height: 1px; background: linear-gradient(90deg, transparent, var(--gold-soft), transparent); border: 0; margin: 0; }
+.muted { color: var(--muted); }
+
+/* ---------- En-tête & menus déroulants ---------- */
+header.site { position: sticky; top: 0; z-index: 50; background: rgba(255,253,252,.96); backdrop-filter: blur(6px); }
+.bar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; padding: 14px 0; }
+.logo { display: flex; align-items: center; gap: 14px; text-decoration: none; }
+.logo .mono {
+  width: 46px; height: 46px; border: 1px solid var(--gold); border-radius: 50%; flex: none;
+  display: grid; place-items: center; font-family: var(--font-display); font-style: italic; font-size: 1.2rem; color: var(--gold);
+}
+.logo .txt { display: flex; flex-direction: column; align-items: center; line-height: 1.1; }
+.logo .name { font-family: var(--font-display); font-size: 1.55rem; letter-spacing: 0.06em; }
+.logo .sub { font-size: 0.6rem; letter-spacing: 0.36em; padding-left: 1.7em; text-transform: uppercase; color: var(--muted); }
+.logo .sign { font-family: var(--font-sign); font-weight: 400; font-size: 2.6rem; line-height: 1.15; padding: 2px 0.3em 0; color: var(--rose-ink); letter-spacing: 0; }
+@media (max-width: 1000px) { header.site .logo .sign { font-size: 2.2rem; } header.site .logo .sub { font-size: 0.52rem; letter-spacing: 0.3em; padding-left: 1.2em; margin-top: -2px; } }
+.logo .sign-lg { font-size: 3.4rem; }
+.band .band-sign { font-family: var(--font-sign); font-size: clamp(3.2rem, 7vw, 4.6rem); color: #e3b6bf; line-height: 1; margin: 0 0 18px !important; }
+.bar .cta-box { justify-self: end; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.bar-addr { font-size: 0.66rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); text-decoration: none; white-space: nowrap; }
+.bar-addr span::before { content: " · "; }
+.bar-addr:hover { color: var(--rose-ink); }
+
+.menu { display: flex; gap: 6px; list-style: none; margin: 0; padding: 0; }
+.menu > li { position: relative; }
+.menu > li > a, .menu > li > button {
+  display: inline-flex; align-items: center; gap: 8px; background: none; border: 0; cursor: pointer;
+  font: inherit; font-size: 0.74rem; font-weight: 400; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--ink); text-decoration: none; padding: 12px 14px;
+}
+.menu > li > a:hover, .menu > li > button:hover, .menu > li.open > button { color: var(--gold); }
+.menu .caret { width: 8px; height: 8px; border-right: 1px solid currentColor; border-bottom: 1px solid currentColor; transform: rotate(45deg) translateY(-3px); transition: transform .25s; }
+.menu li.open .caret { transform: rotate(-135deg) translateY(-1px); }
+.menu .active { color: var(--gold) !important; }
+.drop {
+  position: absolute; top: 100%; left: 50%; min-width: 260px; list-style: none; margin: 0; padding: 14px 0;
+  background: var(--white); border: 1px solid var(--gold-soft); box-shadow: 0 24px 50px -30px rgba(59,47,48,.45);
+  opacity: 0; visibility: hidden; transform: translate(-50%, 8px); transition: opacity .2s, transform .2s, visibility .2s;
+}
+.drop::before { content: ""; position: absolute; top: -6px; left: 50%; width: 10px; height: 10px; background: var(--white); border-left: 1px solid var(--gold-soft); border-top: 1px solid var(--gold-soft); transform: translateX(-50%) rotate(45deg); }
+.menu > li.open .drop { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+@media (hover: hover) and (min-width: 1001px) {
+  .menu > li:hover .drop { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+  .menu > li:hover .caret { transform: rotate(-135deg) translateY(-1px); }
+}
+.drop a { display: flex; flex-direction: column; padding: 10px 26px; text-decoration: none; }
+.drop a strong { font-family: var(--font-display); font-weight: 400; font-size: 1.2rem; }
+.drop a span { font-size: 0.8rem; color: var(--muted); line-height: 1.4; }
+.drop a:hover, .drop a.active { background: var(--blush); }
+.drop a:hover strong { color: var(--gold); }
+
+.burger { display: none; background: none; border: 1px solid var(--gold-soft); width: 46px; height: 46px; cursor: pointer; justify-self: end; position: relative; }
+.burger span, .burger span::before, .burger span::after { position: absolute; left: 13px; width: 18px; height: 1px; background: var(--ink); content: ""; transition: transform .25s, opacity .25s; }
+.burger span { top: 22px; } .burger span::before { left: 0; top: -6px; } .burger span::after { left: 0; top: 6px; }
+.nav-open .burger span { background: transparent; }
+.nav-open .burger span::before { transform: translateY(6px) rotate(45deg); }
+.nav-open .burger span::after { transform: translateY(-6px) rotate(-45deg); }
+
+/* ---------- Boutons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; padding: 15px 30px; text-decoration: none;
+  font-size: 0.72rem; letter-spacing: 0.26em; text-transform: uppercase; font-weight: 400;
+  border: 1px solid var(--gold); cursor: pointer; transition: background .3s, color .3s; font-family: var(--font-body);
+}
+.btn-gold { background: var(--gold); color: var(--white); }
+.btn-gold:hover { background: #9a7846; }
+.btn-line { background: transparent; color: var(--ink); }
+.btn-line:hover { background: var(--blush); }
+.btn-sm { padding: 11px 20px; font-size: 0.66rem; }
+.actions { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+.link { font-size: 0.72rem; letter-spacing: 0.26em; text-transform: uppercase; text-decoration: none; border-bottom: 1px solid var(--gold); padding-bottom: 4px; }
+.link:hover { color: var(--gold); }
+
+/* ---------- Arches & illustrations ---------- */
+.arch { position: relative; width: 100%; aspect-ratio: 3 / 4; border-radius: 999px 999px 0 0; background: linear-gradient(180deg, #fbf3f3, var(--rose)); overflow: hidden; display: grid; place-items: center; }
+.arch::after { content: ""; position: absolute; inset: 10px; border: 1px solid rgba(176,141,87,.55); border-radius: 999px 999px 0 0; pointer-events: none; }
+.arch svg { width: 60%; height: auto; }
+.arch.big svg { width: 100%; height: 100%; position: absolute; inset: 0; }
+
+/* ---------- Accueil ---------- */
+.hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: 64px; align-items: center; padding: 64px 0 104px; }
+.hero h1 { font-size: clamp(2.8rem, 6vw, 4.8rem); }
+.hero .lead { font-size: 1.08rem; max-width: 30em; margin: 28px 0 40px; }
+.hero-art { position: relative; justify-self: center; width: 100%; max-width: 420px; }
+.tag { position: absolute; left: -28px; bottom: 48px; background: var(--white); padding: 16px 22px; border: 1px solid var(--gold-soft); font-family: var(--font-display); font-style: italic; font-size: 1.15rem; box-shadow: 0 18px 40px -24px rgba(59,47,48,.35); }
+.tag small { display: block; font-family: var(--font-body); font-style: normal; font-size: 0.64rem; letter-spacing: 0.26em; text-transform: uppercase; color: var(--gold); }
+
+section { padding: 104px 0; }
+section.blush { background: var(--blush); }
+.head { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: end; margin-bottom: 56px; }
+.head h2 { font-size: clamp(2.2rem, 4.4vw, 3.4rem); }
+.head p { margin: 0; color: var(--muted); max-width: 32em; }
+
+.maison { display: grid; grid-template-columns: 1fr 1.2fr; gap: 72px; align-items: center; }
+.maison .arch { max-width: 360px; }
+.maison-pics { position: relative; max-width: 500px; padding: 0 150px 130px 0; }
+.maison-pics .arch { max-width: 340px; }
+.maison-pics .inset { position: absolute; right: 0; bottom: 0; width: 72%; aspect-ratio: 4 / 3; margin: 0; background: var(--white); padding: 8px; border: 1px solid var(--gold-soft); box-shadow: 0 18px 40px rgba(59,47,48,.14); }
+.maison-pics .inset img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hero-duo { width: 100%; max-width: 470px; margin-left: auto; justify-self: end; padding: 0 130px 110px 0; }
+.hero-duo .arch { width: 100%; max-width: 340px; }
+@media (max-width: 860px) { .hero-duo { margin: 0 auto; max-width: 360px; padding: 0 90px 80px 0; } }
+.maison blockquote { margin: 0 0 28px; font-family: var(--font-display); font-style: italic; font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.35; }
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--gold-soft); border-bottom: 1px solid var(--gold-soft); margin-top: 36px; }
+.facts div { padding: 22px 18px; text-align: center; }
+.facts div + div { border-left: 1px solid var(--gold-soft); }
+.facts b { display: block; font-family: var(--font-display); font-weight: 300; font-size: 2.2rem; color: var(--gold); line-height: 1.1; }
+.facts span { font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); }
+
+.collection { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px 28px; }
+.arch img.ph { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.arch.photo::after { border-color: rgba(255,253,252,.75); }
+/* Catalogue */
+.cat-intro { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin-bottom: 28px; }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.chips button { background: var(--white); border: 1px solid var(--gold-soft); padding: 9px 18px; font: inherit; font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; cursor: pointer; color: var(--ink); }
+.chips button[aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: var(--white); }
+.grid-cat { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.tile { position: relative; margin: 0; padding: 0; border: 0; background: var(--blush); cursor: zoom-in; aspect-ratio: 4 / 5; overflow: hidden; display: block; width: 100%; }
+.tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s; }
+.tile:hover img { transform: scale(1.04); }
+.tile .ref { position: absolute; left: 10px; bottom: 10px; background: rgba(255,253,252,.94); color: var(--ink); font-size: 0.68rem; letter-spacing: 0.2em; padding: 6px 10px; font-family: var(--font-body); }
+.tile[hidden] { display: none; }
+.cat-note { margin: 28px 0 0; font-family: var(--font-display); font-style: italic; font-size: 1.15rem; color: var(--muted); max-width: 46em; }
+/* Visionneuse */
+@media (max-width: 460px) { .hide-xs { display: none; } }
+.hero-addr { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 26px; font-size: 0.9rem; color: var(--muted); text-decoration: none; }
+.hero-addr svg { color: var(--gold); flex: none; }
+.hero-addr b { font-weight: 400; font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); border-bottom: 1px solid var(--gold-soft); padding-bottom: 1px; }
+.hero-addr:hover b { color: var(--rose-ink); }
+.fetes { display: flex; justify-content: center; align-items: center; gap: 22px; padding: 14px 24px; background: linear-gradient(90deg, #f8e9ea, #fdf4f4, #f8e9ea); border-bottom: 1px solid var(--gold-soft); text-decoration: none; text-align: center; }
+.fetes .f-t { font-family: var(--font-sign); font-size: 2rem; line-height: 1; color: var(--rose-ink); }
+.fetes .f-d { font-size: 0.9rem; color: var(--muted); }
+.fetes .f-l { font-size: 0.7rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--rose-ink); border-bottom: 1px solid var(--rose-ink); padding-bottom: 2px; white-space: nowrap; }
+.fetes:hover .f-l { color: var(--gold); border-color: var(--gold); }
+@media (max-width: 760px) { .fetes { flex-direction: column; gap: 6px; padding: 14px 18px; } .fetes .f-t { font-size: 1.7rem; } .fetes .f-d { font-size: 0.8rem; } }
+.fetes-bar { position: relative; z-index: 1; }
+header.site .bar { position: relative; z-index: 5; }
+.fetes-bar.hidden { display: none; }
+.fetes-bar .fetes { padding-right: 56px; padding-left: 56px; }
+.f-x { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; border: 1px solid var(--gold-soft); background: rgba(255,255,255,.7); border-radius: 50%; font-size: 18px; line-height: 1; color: var(--rose-ink); cursor: pointer; }
+.f-x:hover { background: #fff; }
+@media (max-width: 760px) { .fetes-bar .fetes { padding: 8px 44px 8px 14px; gap: 2px; } .fetes .f-d { display: none; } .fetes .f-t { font-size: 1.45rem; } .f-x { right: 8px; width: 26px; height: 26px; font-size: 16px; } }
+
+.fetes-bar .fetes { background: #a85d6e; border-bottom: 1px solid #8f4c5c; }
+.fetes .f-w { display: contents; }
+.fetes .f-img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 2px solid #fff; flex: none; }
+.fetes-bar .fetes .f-t { color: #fff; }
+.fetes-bar .fetes .f-d { color: #f6e3e6; }
+.fetes-bar .fetes .f-l { color: #fff; border-color: #fff; }
+.fetes-bar .fetes:hover .f-l { color: #f6e3e6; border-color: #f6e3e6; }
+.fetes-bar .f-x { background: rgba(255,255,255,.15); color: #fff; border-color: rgba(255,255,255,.6); }
+.fetes-bar .f-x:hover { background: rgba(255,255,255,.3); }
+@media (max-width: 760px) { .fetes-bar .fetes { flex-direction: row; gap: 10px; } .fetes .f-w { display: flex; flex-direction: column; align-items: flex-start; } .fetes .f-img { width: 34px; height: 34px; } }
+.gal-h { font-size: clamp(2.2rem, 4.4vw, 3.4rem); }
+.gal-t { font-family: var(--font-display); font-weight: 400; font-size: 1.5rem; margin: 40px 0 16px; }
+.gal { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.gal.gal-2 { grid-template-columns: repeat(2, 1fr); }
+.gal.gal-5 { grid-template-columns: repeat(5, 1fr); }
+.gal.gal-5 .gal-i { aspect-ratio: 4 / 5; }
+.gal-i { aspect-ratio: 4 / 3; overflow: hidden; background: var(--blush, #f7e9ea); }
+.gal-i img { width: 100%; height: 100%; object-fit: cover; display: block; }
+@media (max-width: 760px) { .gal.gal-2 { grid-template-columns: 1fr; } .gal.gal-5 { grid-template-columns: repeat(2, 1fr); } .gal { grid-template-columns: repeat(2, 1fr); gap: 10px; } }
+.lb { position: fixed; inset: 0; z-index: 100; background: rgba(43,33,34,.92); display: none; align-items: center; justify-content: center; padding: 24px; }
+.lb.open { display: flex; }
+.lb-box { display: grid; grid-template-columns: minmax(0, 1fr) 320px; max-width: 1100px; width: 100%; max-height: calc(100vh - 48px); background: var(--white); }
+.lb-img { background: #1f1819; display: flex; align-items: center; justify-content: center; min-height: 0; }
+.lb-img img { max-width: 100%; max-height: calc(100vh - 48px); object-fit: contain; display: block; }
+.lb-side { padding: 36px 30px; display: flex; flex-direction: column; gap: 14px; overflow-y: auto; }
+.lb-ref { font-family: var(--font-display); font-size: 2.4rem; line-height: 1; }
+.lb-sub { font-size: 0.72rem; letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold); }
+.lb-side p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+.lb-side .btn { width: 100%; }
+.lb-close, .lb-nav { position: absolute; background: rgba(255,253,252,.12); border: 1px solid rgba(255,253,252,.4); color: #fff; width: 48px; height: 48px; cursor: pointer; font-size: 1.4rem; line-height: 1; }
+.lb-close { top: 18px; right: 18px; }
+.lb-prev { left: 18px; top: 50%; transform: translateY(-50%); }
+.lb-next { right: 18px; top: 50%; transform: translateY(-50%); }
+@media (max-width: 1000px) { .grid-cat { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 760px) { .grid-cat { grid-template-columns: repeat(2, 1fr); gap: 12px; } .lb { padding: 0; } .lb-box { grid-template-columns: 1fr; max-height: 100vh; height: 100%; overflow-y: auto; } .lb-img img { max-height: 62vh; } .lb-side { padding: 22px 20px 30px; } .lb-nav { top: 31vh; } }
+.item { display: flex; flex-direction: column; gap: 16px; text-decoration: none; }
+.item .num { font-family: var(--font-display); font-style: italic; color: var(--gold); }
+.item h3 { font-size: 1.65rem; transition: color .25s; }
+.item p { margin: 0; color: var(--muted); font-size: 0.96rem; }
+.item .go { font-size: 0.66rem; letter-spacing: 0.26em; text-transform: uppercase; color: var(--gold); }
+.item:hover h3 { color: var(--gold); }
+.item .arch { transition: transform .4s; }
+.item:hover .arch { transform: translateY(-4px); }
+
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; counter-reset: s; }
+.step { padding-top: 26px; border-top: 1px solid var(--gold-soft); }
+.step::before { counter-increment: s; content: "0" counter(s); display: block; font-family: var(--font-display); font-style: italic; font-size: 1.1rem; color: var(--gold); margin-bottom: 10px; }
+.step h3 { font-size: 1.55rem; margin-bottom: 10px; }
+.step p { margin: 0; color: var(--muted); }
+
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.duo.solo { grid-template-columns: 1fr; max-width: 860px; }
+.duo.solo .panel { align-items: center; text-align: center; }
+.panel { background: var(--white); border: 1px solid var(--gold-soft); padding: 44px; position: relative; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.panel::before { content: ""; position: absolute; inset: 8px; border: 1px solid rgba(217,195,154,.45); pointer-events: none; }
+.panel h3 { font-size: 1.9rem; }
+.panel p { margin: 0; color: var(--muted); }
+.panel .btn, .panel .link { position: relative; z-index: 1; margin-top: 8px; }
+
+.score-row { display: flex; align-items: baseline; gap: 18px; }
+.score { font-family: var(--font-display); font-size: 4rem; font-weight: 300; color: var(--gold); line-height: 1; }
+.score-row p { margin: 0; color: var(--muted); }
+.reviews { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+.review { margin: 0; padding-top: 28px; border-top: 1px solid var(--gold-soft); }
+.review blockquote { margin: 0; font-family: var(--font-display); font-style: italic; font-size: 1.5rem; line-height: 1.45; }
+.review blockquote::before { content: "\201C"; display: block; font-size: 3.2rem; line-height: .6; color: var(--gold); margin-bottom: 10px; font-style: normal; }
+.review figcaption { margin-top: 20px; font-size: 0.7rem; letter-spacing: 0.26em; text-transform: uppercase; color: var(--gold); }
+
+.band { background: var(--ink); color: var(--white); padding: 80px 0; text-align: center; }
+.band h2 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 16px; }
+.band p { color: #d8cfcf; margin: 0 auto 32px; max-width: 34em; }
+.band .actions { justify-content: center; }
+.band .btn-line { color: var(--white); }
+.band .btn-line:hover { background: rgba(255,255,255,.08); }
+
+/* ---------- Pages intérieures ---------- */
+.page-hero { padding: 72px 0 80px; background: linear-gradient(180deg, var(--blush), var(--white)); }
+.crumbs { font-size: 0.7rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); margin-bottom: 22px; }
+.crumbs a { text-decoration: none; } .crumbs a:hover { color: var(--gold); }
+.page-hero .grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 64px; align-items: center; }
+.page-hero h1 { font-size: clamp(2.6rem, 5.5vw, 4.2rem); }
+.page-hero .lead { margin: 24px 0 34px; font-size: 1.08rem; color: var(--muted); max-width: 32em; }
+.page-hero .arch { max-width: 320px; justify-self: center; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+.list { list-style: none; margin: 0; padding: 0; }
+.list li { padding: 18px 0; border-bottom: 1px solid #efe3e3; display: grid; grid-template-columns: 28px 1fr; gap: 12px; }
+.list li::before { content: ""; width: 7px; height: 7px; border: 1px solid var(--gold); transform: rotate(45deg); margin-top: 11px; }
+.list b { font-family: var(--font-display); font-weight: 400; font-size: 1.3rem; display: block; line-height: 1.3; }
+.list span { color: var(--muted); font-size: 0.96rem; }
+.aside-card { background: var(--blush); padding: 40px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.aside-card h3 { font-size: 1.8rem; }
+.aside-card p { margin: 0; color: var(--muted); }
+.others { display: flex; flex-wrap: wrap; gap: 12px; }
+.chip { border: 1px solid var(--gold-soft); padding: 9px 18px; font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; text-decoration: none; background: var(--white); }
+.chip:hover { border-color: var(--gold); color: var(--gold); }
+.prose { max-width: 40em; }
+.prose p { margin: 0 0 18px; }
+.en-block { margin-top: 32px; padding-top: 28px; border-top: 1px solid var(--gold-soft); font-family: var(--font-display); font-style: italic; font-size: 1.25rem; }
+
+.contact { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--gold-soft); background: var(--white); }
+.contact > div { padding: 48px; }
+.contact > div + div { border-left: 1px solid var(--gold-soft); }
+.c-line { padding: 18px 0; border-bottom: 1px solid #efe3e3; display: flex; flex-direction: column; gap: 4px; }
+.c-line:last-child { border-bottom: 0; }
+.c-label { font-size: 0.68rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); }
+.c-value { font-family: var(--font-display); font-size: 1.55rem; font-weight: 400; }
+.c-value a { text-decoration: none; } .c-value a:hover { color: var(--gold); }
+.c-actions { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 4px; }
+.mini { background: none; border: 0; padding: 0; font: inherit; font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); cursor: pointer; text-decoration: none; border-bottom: 1px solid var(--gold-soft); }
+.mini:hover { color: var(--gold); }
+.hours h3 { font-size: 1.9rem; margin-bottom: 18px; }
+.hours table { width: 100%; border-collapse: collapse; }
+.hours th, .hours td { padding: 14px 0; border-bottom: 1px solid #efe3e3; text-align: left; font-variant-numeric: tabular-nums; }
+.hours th { font-weight: 400; letter-spacing: 0.06em; }
+.hours td { text-align: right; color: var(--muted); }
+.hours .note { margin: 22px 0 0; font-family: var(--font-display); font-style: italic; font-size: 1.15rem; }
+
+/* ---------- Florajet ---------- */
+.fj-mini { width: 150px; height: auto; position: relative; z-index: 1; margin-top: 6px; }
+.fj { display: grid; grid-template-columns: 300px 1fr; gap: 64px; align-items: center; }
+.fj-badge { aspect-ratio: 1; border-radius: 50%; border: 1px solid var(--gold); position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; background: var(--white); text-align: center; }
+.fj-badge::before { content: ""; position: absolute; inset: 10px; border-radius: 50%; border: 1px solid rgba(176,141,87,.45); }
+.fj-since, .fj-sub { font-size: 0.66rem; letter-spacing: 0.3em; padding-left: 0.3em; text-transform: uppercase; color: var(--gold); position: relative; }
+.fj-logo { width: 68%; height: auto; display: block; margin: 8px 0; position: relative; }
+.fj h2 { font-size: clamp(2.2rem, 4.4vw, 3.4rem); }
+@media (max-width: 1000px) { .fj { grid-template-columns: 1fr; gap: 32px; } .fj-badge { max-width: 240px; width: 100%; margin: 0 auto; } }
+
+/* ---------- Carte ---------- */
+.map-wrap { margin: 0 auto; max-width: 1072px; background: var(--white); border: 1px solid var(--gold-soft); padding: 12px; overflow-x: auto; }
+.map { display: block; width: 100%; height: auto; min-width: 640px; }
+.map-wrap figcaption { position: sticky; left: 0; max-width: calc(100vw - 72px); padding: 14px 6px 4px; font-size: 0.7rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); }
+.m-town { font-family: var(--font-display); font-size: 24px; fill: var(--ink); }
+.m-vil { font-family: var(--font-body); font-size: 15px; fill: #6d5d5e; }
+.m-be { fill: #8a6d40; font-style: italic; }
+.m-km { font-family: var(--font-body); font-size: 15px; fill: var(--gold); letter-spacing: .12em; }
+.m-river { font-family: var(--font-display); font-style: italic; font-size: 22px; fill: #8fa9bd; }
+.m-mono { font-family: var(--font-sign); font-size: 22px; fill: var(--rose-ink); }
+.m-home { font-family: var(--font-display); font-size: 31px; font-weight: 500; fill: var(--ink); paint-order: stroke; stroke: #fbf3f3; stroke-width: 6px; }
+.m-zone { font-family: var(--font-body); font-size: 15px; letter-spacing: .24em; text-transform: uppercase; fill: var(--gold); font-weight: 500; }
+.m-country { font-family: var(--font-body); font-size: 16px; letter-spacing: .45em; text-transform: uppercase; fill: var(--muted); }
+
+/* ---------- Pied de page ---------- */
+footer.site { background: var(--blush); padding: 72px 0 36px; }
+.legal a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.legal-page .legal-item { max-width: 760px; }
+.legal-item { padding: 26px 0; border-bottom: 1px solid var(--rose); }
+.legal-item h3 { font-family: "Cormorant Garamond", serif; font-weight: 500; font-size: 1.5rem; margin: 0 0 8px; color: var(--ink); }
+.legal-item p { margin: 0; color: var(--muted); line-height: 1.75; }
+.foot { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 40px; }
+.foot h4 { margin: 0 0 14px; font-weight: 400; font-size: 0.7rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); }
+.foot ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.foot a { text-decoration: none; font-size: 0.95rem; } .foot a:hover { color: var(--gold); }
+.foot p { margin: 14px 0 0; color: var(--muted); font-size: 0.95rem; }
+.legal { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--gold-soft); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+.view[hidden] { display: none; }
+.view { animation: fade .45s ease both; }
+@keyframes fade { from { opacity: .4; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .view { animation: none; } * { transition: none !important; } }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1000px) {
+  .bar { grid-template-columns: 1fr auto auto; }
+  .bar .cta { display: none; }
+  .bar .cta-box { align-items: flex-end; }
+  .bar-addr { display: flex; flex-direction: column; align-items: flex-end; font-size: 0.62rem; letter-spacing: 0.1em; line-height: 1.35; text-align: right; }
+  .bar-addr span { font-size: 0.62rem; }
+  .bar-addr span::before { content: none; }
+  .burger { display: block; }
+  nav.main { position: fixed; top: 75px; left: 0; right: 0; height: calc(100vh - 75px); height: calc(100dvh - 75px); background: var(--white); overflow-y: auto; padding: 12px 24px 40px; display: none; border-top: 1px solid var(--gold-soft); }
+  .nav-open nav.main { display: block; }
+  .nav-open header.site { backdrop-filter: none; background: var(--white); }
+  .nav-open { overflow: hidden; }
+  .menu { flex-direction: column; gap: 0; }
+  .menu > li { border-bottom: 1px solid #efe3e3; }
+  .menu > li > a, .menu > li > button { width: 100%; justify-content: space-between; padding: 18px 4px; font-size: 0.82rem; }
+  .drop { position: static; transform: none; opacity: 1; visibility: visible; box-shadow: none; border: 0; padding: 0 0 12px; display: none; min-width: 0; }
+  .drop::before { display: none; }
+  .menu > li.open .drop { display: block; transform: none; }
+  .drop a { padding: 10px 12px; }
+  .collection { grid-template-columns: repeat(2, 1fr); }
+  .head, .maison, .cols, .reviews, .duo, .page-hero .grid { grid-template-columns: 1fr; gap: 32px; }
+  .steps { grid-template-columns: 1fr; gap: 24px; }
+  .foot { grid-template-columns: 1fr 1fr; }
+  .contact { grid-template-columns: 1fr; }
+  .contact > div + div { border-left: 0; border-top: 1px solid var(--gold-soft); }
+}
+@media (max-width: 760px) {
+  .hero { grid-template-columns: 1fr; gap: 48px; padding-top: 32px; }
+  .hero-art { max-width: 300px; }
+  .tag { left: -12px; }
+  section { padding: 72px 0; }
+  .contact > div, .panel, .aside-card { padding: 30px 24px; }
+  .page-hero .arch { max-width: 240px; }
+}
+@media (max-width: 460px) {
+  .collection, .foot { grid-template-columns: 1fr; }
+  .facts b { font-size: 1.7rem; }
+}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#accueil" aria-label="Flora'Val, accueil">
+      <span class="txt"><span class="sign">Flora&#8217;Val</span><span class="sub">Artisan fleuriste</span></span>
+    </a>
+    <nav class="main" aria-label="Navigation principale">
+      <ul class="menu">
+        <li><a href="#accueil" data-nav="accueil">Accueil</a></li>
+        <li>
+          <button type="button" aria-expanded="false" aria-controls="dd-creations" data-group="creations">Créations <i class="caret"></i></button>
+          <ul class="drop" id="dd-creations">
+            <li><a href="#bouquets"><strong>Bouquets</strong><span>Offrir, remercier, célébrer</span></a></li>
+            <li><a href="#mariages"><strong>Mariages</strong><span>Mariée, cortège, décoration</span></a></li>
+            <li><a href="#deuil"><strong>Deuil & hommages</strong><span>Gerbes, couronnes, coussins</span></a></li>
+            <li><a href="#compositions"><strong>Compositions</strong><span>Coupes, centres de table, fantaisie</span></a></li>
+            <li><a href="#plantes"><strong>Plantes</strong><span>Plantes fleuries et coupes</span></a></li>
+            <li><a href="#fleurissement"><strong>Fleurissement & pépinière</strong><span>Plants de massif, jardinières</span></a></li>
+            <li><a href="#noel"><strong>Noël & fêtes</strong><span>Centres de table, couronnes de l'Avent</span></a></li>
+          </ul>
+        </li>
+        <li>
+          <button type="button" aria-expanded="false" aria-controls="dd-services" data-group="services">Services <i class="caret"></i></button>
+          <ul class="drop" id="dd-services">
+            <li><a href="#livraison"><strong>Livraison</strong><span>25 km autour de Baâlon, Belgique comprise</span></a></li>
+            <li><a href="#cimetiere-americain"><strong>Cimetière américain</strong><span>Meuse-Argonne · English spoken</span></a></li>
+            <li><a href="#ceremonies"><strong>Communes & cérémonies</strong><span>Mairies, associations, commémorations</span></a></li>
+            <li><a href="#sur-mesure"><strong>Commande sur mesure</strong><span>Une création selon vos envies</span></a></li>
+          </ul>
+        </li>
+        <li>
+          <button type="button" aria-expanded="false" aria-controls="dd-maison" data-group="maison">La maison <i class="caret"></i></button>
+          <ul class="drop" id="dd-maison">
+            <li><a href="#avis"><strong>Avis clients</strong><span>100 % de recommandations</span></a></li>
+            <li><a href="#contact"><strong>Horaires & contact</strong><span>Appel, SMS ou Messenger</span></a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <div class="cta-box">
+      <a class="btn btn-gold btn-sm cta" href="tel:+33631643444">06 31 64 34 44</a>
+      <a class="bar-addr" href="https://www.google.com/maps/dir/?api=1&amp;destination=2+rue+de+Villers+55700+Ba%C3%A2lon" target="_blank" rel="noopener">2 rue de Villers<span>55700 Baâlon</span></a>
+    </div>
+    <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><span></span></button>
+  </div>
+  <div class="fetes-bar" id="fetes"><a class="fetes" href="#noel"><img class="f-img" src="img/noel-badge-1.jpg" alt=""><span class="f-w"><span class="f-t">Joyeuses fêtes</span><span class="f-d">Bouquets de Noël, couronnes de l’Avent et centres de table : en boutique ou sur commande.</span><span class="f-l">Voir la collection</span></span></a><button class="f-x" type="button" aria-label="Fermer">&times;</button></div>
+  <hr class="rule">
+</header>
+
+<main>
+  <!-- ================= ACCUEIL ================= -->
+  <div class="view" data-view="accueil">
+    <div class="wrap">
+      <div class="hero">
+        <div>
+          <p class="eyebrow">Baâlon (55700)<span class="hide-xs"> · Nord meusien</span></p>
+          <h1>L'art floral, <em>composé à la main</em> pour dire ce que les mots ne disent pas</h1>
+          <p class="lead muted">Bouquets, mariages, hommages : Flora'Val sélectionne chaque fleur et crée des compositions sur mesure. Poussez la porte de notre boutique à Baâlon, ou faites-vous livrer dans un large périmètre alentour.</p>
+          <div class="actions">
+            <a class="btn btn-gold" href="tel:+33631643444">Commander · 06 31 64 34 44</a>
+            <a class="btn btn-line" href="#bouquets">Nos créations</a>
+          </div>
+          <a class="hero-addr" href="https://www.google.com/maps/dir/?api=1&amp;destination=2+rue+de+Villers+55700+Ba%C3%A2lon" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Boutique : 2 rue de Villers, 55700 Baâlon</span><b>Itinéraire →</b></a>
+        </div>
+        <div class="hero-art">
+          <div class="arch big photo"><img class="ph" src="img/boutique-7.jpg" alt="Bouquet de roses blanches porté par la fleuriste de Flora'Val">
+          </div>
+          <div class="tag"><small>Recommandé par</small>100 % des clients</div>
+        </div>
+      </div>
+    </div>
+
+    <section class="blush">
+      <div class="wrap maison">
+        <div class="maison-pics">
+          <div class="arch photo"><img class="ph" src="img/boutique-4.jpg" style="object-position:62% 50%" alt="Entrée de la boutique Flora'Val à Baâlon">
+          </div>
+          <figure class="inset"><img src="img/boutique-3.jpg" alt="Intérieur de la boutique Flora'Val"></figure>
+        </div>
+        <div>
+          <p class="eyebrow">La maison</p>
+          <blockquote>« Des fleurs fraîches, choisies une à une, et composées pour l'occasion qui compte pour vous. »</blockquote>
+          <p class="muted">Installée au 2 rue de Villers à Baâlon, Flora'Val est une boutique d'artisan fleuriste. Des arrivages réguliers de fleurs coupées et de plantes fleuries renouvellent la boutique tout au long de la semaine. Bouquets du quotidien, mariages, hommages : chaque création est composée à la main.</p>
+          <div class="facts">
+            <div><b>100 %</b><span>Recommandé</span></div>
+            <div><b>16</b><span>Avis clients</span></div>
+            <div><b>1 000+</b><span>Abonnés Facebook</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="head">
+          <div><p class="eyebrow">Nos créations</p><h2>Chaque composition, <em>une pièce unique</em></h2></div>
+          <p>Composées avec des fleurs de saison fraîchement arrivées, nos créations s'accordent à l'occasion, à vos couleurs et à vos envies.</p>
+        </div>
+        <div class="collection" id="home-collection"></div>
+      </div>
+    </section>
+
+    <section class="blush">
+      <div class="wrap">
+        <div class="head">
+          <div><p class="eyebrow">Commander</p><h2>Simple, <em>en trois temps</em></h2></div>
+          <p>Que ce soit pour demain ou pour un mariage dans six mois, la commande se fait directement avec la boutique.</p>
+        </div>
+        <div class="steps">
+          <div class="step"><h3>Vous appelez</h3><p>Par <a href="tel:+33631643444">téléphone</a> ou <a href="sms:+33631643444">SMS</a> au <a href="tel:+33631643444">06 31 64 34 44</a>, ou sur <a href="https://m.me/flora.val.baalon" target="_blank" rel="noopener">Messenger</a> (Facebook).</p></div>
+          <div class="step"><h3>On compose ensemble</h3><p>L'occasion, les couleurs, le style, le budget : nous vous conseillons.</p></div>
+          <div class="step"><h3>Retrait ou livraison</h3><p>À la boutique de Baâlon, ou livré à l'adresse de votre choix dans un large périmètre. Paiement en boutique, ou à distance par un lien sécurisé envoyé par SMS.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap duo solo">
+        <div class="panel">
+          <p class="eyebrow">Livraison</p>
+          <h3>Vos fleurs, là où elles comptent</h3>
+          <p>Chez vous, chez ceux que vous aimez, au bureau, pour un mariage ou une cérémonie, dans un rayon d'environ 25 km autour de Baâlon, Belgique comprise. Partenaire Florajet depuis la création : livraison partout en France et à l'étranger.</p>
+          <img class="fj-mini" data-fj alt="Florajet, fleuriste partenaire">
+          <a class="link" href="#livraison">Voir la carte</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="blush">
+      <div class="wrap">
+        <div class="head">
+          <div><p class="eyebrow">Avis clients</p><h2>Ils nous ont <em>fait confiance</em></h2></div>
+          <div class="score-row"><span class="score">100 %</span><p>de recommandations<br>sur 16 avis Facebook</p></div>
+        </div>
+        <div class="reviews" data-reviews></div>
+        <p style="margin:48px 0 0;display:flex;gap:28px;flex-wrap:wrap;align-items:center"><a class="btn btn-gold btn-sm" href="https://g.page/r/CdFERcegHSTVEAE/review" target="_blank" rel="noopener">Laisser un avis Google</a><a class="link" href="#avis">Tous les avis</a></p>
+      </div>
+    </section>
+
+    <div class="band">
+      <div class="wrap">
+        <p class="band-sign" aria-hidden="true">Flora&#8217;Val</p>
+        <h2>Une occasion à fleurir ?</h2>
+        <p>Passez découvrir les fleurs du moment en boutique à Baâlon, ou appelez-nous pour commander.</p>
+        <div class="actions">
+          <a class="btn btn-gold" href="tel:+33631643444">Appeler Flora'Val</a>
+          <a class="btn btn-line" href="#contact">Horaires & contact</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= PAGES INTÉRIEURES (remplies par le script) ================= -->
+  <div class="view" data-view="page" hidden></div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="logo" href="#accueil" aria-label="Flora'Val, accueil"><span class="txt"><span class="sign sign-lg">Flora&#8217;Val</span><span class="sub">Artisan fleuriste · Baâlon</span></span></a>
+        <p>2 rue de Villers, 55700 Baâlon<br><a href="tel:+33631643444">06 31 64 34 44</a> · appel, SMS ou Messenger</p>
+      </div>
+      <div><h4>Créations</h4><ul><li><a href="#bouquets">Bouquets</a></li><li><a href="#mariages">Mariages</a></li><li><a href="#deuil">Deuil & hommages</a></li><li><a href="#compositions">Compositions</a></li><li><a href="#plantes">Plantes</a></li><li><a href="#fleurissement">Fleurissement & pépinière</a></li><li><a href="#noel">Noël & fêtes</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="#livraison">Livraison</a></li><li><a href="#cimetiere-americain">Cimetière américain</a></li><li><a href="#ceremonies">Communes & cérémonies</a></li><li><a href="#sur-mesure">Sur mesure</a></li></ul></div>
+      <div><h4>La maison</h4><ul><li><a href="#avis">Avis clients</a></li><li><a href="#contact">Horaires & contact</a></li><li><a href="https://www.facebook.com/flora.val.baalon">Facebook</a></li><li><a href="https://g.page/r/CdFERcegHSTVEAE" target="_blank" rel="noopener">Google</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© Flora'Val · Baâlon</span><span><a href="#mentions-legales">Mentions légales</a> · Artisan fleuriste · Meuse</span></div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var FJ_LOGO = "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+PHN2ZyB3aWR0aD0iODY1IiBoZWlnaHQ9IjE3MSIgdmlld0JveD0iMCAwIDg2NSAxNzEiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxwYXRoIGQ9Ik0yMDAuNzczIDE2Mi4zNzlWMTM0LjM2NkgxOTQuOTA5VjE2Mi45OTRDMTk0LjkwOSAxNjcuMzI4IDE5Ny41OCAxNzAuMDIgMjAyLjMxOSAxNzAuMzg1SDIwNS4wOTJWMTY0LjUzNkgyMDIuOTI5QzIwMS41OTQgMTY0LjUzNiAyMDAuNzY3IDE2My43MTEgMjAwLjc2NyAxNjIuMzc5SDIwMC43NzNaIiBmaWxsPSIjNEM2ODVEIi8+CjxwYXRoIGQ9Ik0yMTUuMjc1IDEzNC4wNjJDMjEzLjIzNSAxMzQuMDYyIDIxMS41NzMgMTM1LjcxOCAyMTEuNTczIDEzNy43NTNDMjExLjU3MyAxMzkuNzg5IDIxMy4yMzUgMTQxLjQ0NSAyMTUuMjc1IDE0MS40NDVDMjE3LjMxNiAxNDEuNDQ1IDIxOC45NzcgMTM5Ljc4OSAyMTguOTc3IDEzNy43NTNDMjE4Ljk3NyAxMzUuNzE4IDIxNy4zMTYgMTM0LjA2MiAyMTUuMjc1IDEzNC4wNjJaIiBmaWxsPSIjNEM2ODVEIi8+CjxwYXRoIGQ9Ik0yMTguMDU1IDE0NC4yMTdIMjEyLjE5VjE3MC4wNzRIMjE4LjA1NVYxNDQuMjE3WiIgZmlsbD0iIzRDNjg1RCIvPgo8cGF0aCBkPSJNMjM4LjczMyAxNjEuODM4TDIzMS4zMyAxNDQuMjE3SDIyNC42NjVMMjM1Ljk2NyAxNzAuMDc0SDI0MS41MDZMMjUyLjgwOCAxNDQuMjE3SDI0Ni4xNDNMMjM4LjczMyAxNjEuODM4WiIgZmlsbD0iIzRDNjg1RCIvPgo8cGF0aCBkPSJNMjY1LjI3NSAxNDcuMDcxVjE0NC4yMThIMjU5LjQxMVYxNzAuMzc4SDI2NS4yNzVWMTU3LjQ1QzI2NS4yNzUgMTUyLjgyNSAyNjguMTY0IDE1MC4wNiAyNzIuOTkxIDE1MC4wNkgyNzQuNTNWMTQzLjkwNkgyNzIuOTkxQzI3MC4wMDEgMTQzLjkwNiAyNjcuMzAzIDE0NS4wMzYgMjY1LjI3NSAxNDcuMDY0VjE0Ny4wNzFaIiBmaWxsPSIjNEM2ODVEIi8+CjxwYXRoIGQ9Ik0zMDYuMzMzIDE2Mi45OTRWMTQ0LjIxN0gzMDAuNDY5VjE0Ni44MTRDMjk4LjM0NyAxNDQuNzY1IDI5NS4zOTEgMTQzLjYwMiAyOTIuMTM3IDE0My42MDJDMjg0Ljg2OSAxNDMuNjAyIDI3OS4xNzQgMTQ5LjU1MiAyNzkuMTc0IDE1Ny4xNDZDMjc5LjE3NCAxNjQuNzM5IDI4NC43MjYgMTcwLjY2MiAyOTIuMTM3IDE3MUMyOTUuODUyIDE3MSAyOTguOTIzIDE2OS43MDkgMzAxLjI3NiAxNjcuMTU5QzMwMi4xOTggMTY5LjI1NiAzMDQuMjU5IDE3MC4zODUgMzA3LjI2MiAxNzAuMzg1SDMwOS40MjVWMTY0LjUzNkgzMDcuODc5QzMwNi44NDIgMTY0LjUzNiAzMDYuMzMzIDE2NC4wMjkgMzA2LjMzMyAxNjIuOTk0Wk0yOTMuMDU5IDE2NC44NEMyODguNjU5IDE2NC44NCAyODUuMzQzIDE2MS41MzQgMjg1LjM0MyAxNTcuMTQ2QzI4NS4zNDMgMTUyLjc1NyAyODguMzg3IDE0OS40NTEgMjkyLjc1NCAxNDkuNDUxQzI5Ny4xMiAxNDkuNDUxIDMwMC40NjkgMTUyLjc1NyAzMDAuNDY5IDE1Ny4xNDZDMzAwLjQ2OSAxNjEuNTM0IDI5Ny40MjUgMTY0Ljg0IDI5My4wNTkgMTY0Ljg0WiIgZmlsbD0iIzRDNjg1RCIvPgo8cGF0aCBkPSJNMzE5LjYwMSAxMzQuMDYyQzMxNy41NiAxMzQuMDYyIDMxNS44OTkgMTM1LjcxOCAzMTUuODk5IDEzNy43NTNDMzE1Ljg5OSAxMzkuNzg5IDMxNy41NiAxNDEuNDQ1IDMxOS42MDEgMTQxLjQ0NUMzMjEuNjQyIDE0MS40NDUgMzIzLjMwMyAxMzkuNzg5IDMyMy4zMDMgMTM3Ljc1M0MzMjMuMzAzIDEzNS43MTggMzIxLjY0MiAxMzQuMDYyIDMxOS42MDEgMTM0LjA2MloiIGZpbGw9IiM0QzY4NUQiLz4KPHBhdGggZD0iTTMyMi4zODEgMTQ0LjIxN0gzMTYuNTE2VjE3MC4wNzRIMzIyLjM4MVYxNDQuMjE3WiIgZmlsbD0iIzRDNjg1RCIvPgo8cGF0aCBkPSJNMzQxLjczIDE1NC4xMzdDMzM4LjcyIDE1My4yNTggMzM2Ljg4OSAxNTIuNjI5IDMzNi44ODkgMTUxLjI5N0MzMzYuODg5IDE0OS40MjQgMzM5LjIwOCAxNDkuMTQgMzQwLjU5MSAxNDkuMTRDMzQyLjA4OSAxNDkuMTQgMzQ0LjYwNSAxNDkuNDU4IDM0NC42MDUgMTUxLjYwMVYxNTIuNTIxSDM1MC40NjlWMTUxLjYwMUMzNTAuNDY5IDE0Ni44MTQgMzQ2LjUwMyAxNDMuNTk1IDM0MC41OTEgMTQzLjU5NUMzMzQuNjc5IDE0My41OTUgMzMxLjAyNSAxNDcuMDEgMzMxLjAyNSAxNTEuOTA1QzMzMS4wMjUgMTU3LjI0IDMzNS45MTMgMTU4LjU5MiAzMzkuODQ1IDE1OS42NzRDMzQyLjk5OCAxNjAuNTQgMzQ0LjkxNiAxNjEuMTgyIDM0NC45MTYgMTYyLjY4M0MzNDQuOTE2IDE2NC4zODcgMzQyLjkwMyAxNjUuMTQ0IDM0MC45MDMgMTY1LjE0NEMzMzguMzYgMTY1LjE0NCAzMzYuNTc3IDE2NC4wMDIgMzM2LjU3NyAxNjIuMzcyVjE2MS40NTNIMzMwLjcxM1YxNjIuMzcyQzMzMC43MTMgMTY3LjExMiAzMzUuMDkzIDE3MC42ODIgMzQwLjg5NiAxNzAuNjgyQzM0Ni43IDE3MC42ODIgMzUwLjc3NCAxNjcuMTg2IDM1MC43NzQgMTYyLjM3MkMzNTAuNzc0IDE1Ni43NjcgMzQ1Ljc1NyAxNTUuMzA2IDM0MS43MjMgMTU0LjEzTDM0MS43MyAxNTQuMTM3WiIgZmlsbD0iIzRDNjg1RCIvPgo8cGF0aCBkPSJNMzcxLjQ1OSAxNDMuNjAyQzM2My42NjkgMTQzLjYwMiAzNTcuNTY3IDE0OS41NTIgMzU3LjU2NyAxNTcuMTQ2QzM1Ny41NjcgMTY0LjczOSAzNjMuNjY5IDE3MC42ODkgMzcxLjQ1OSAxNzAuNjg5QzM3OS4yNDkgMTcwLjY4OSAzODUuMzUgMTY0LjczOSAzODUuMzUgMTU3LjE0NkMzODUuMzUgMTQ5LjU1MiAzNzkuMjQ5IDE0My42MDIgMzcxLjQ1OSAxNDMuNjAyWk0zNzEuNDU5IDE2NC44NEMzNjcuMDU5IDE2NC44NCAzNjMuNzQ0IDE2MS41MzQgMzYzLjc0NCAxNTcuMTQ2QzM2My43NDQgMTUyLjc1NyAzNjcuMDU5IDE0OS40NTEgMzcxLjQ1OSAxNDkuNDUxQzM3NS44NTkgMTQ5LjQ1MSAzNzkuMTc0IDE1Mi43NTcgMzc5LjE3NCAxNTcuMTQ2QzM3OS4xNzQgMTYxLjUzNCAzNzUuODU5IDE2NC44NCAzNzEuNDU5IDE2NC44NFoiIGZpbGw9IiM0QzY4NUQiLz4KPHBhdGggZD0iTTQxNy43NTcgMTYyLjk5NFYxNTQuMzczQzQxNy43NTcgMTQ3LjgyOCA0MTMuNTIgMTQzLjYwMiA0MDYuOTU3IDE0My42MDJDNDAzLjkgMTQzLjYwMiA0MDEuMjM1IDE0NC41NjIgMzk5LjI0MiAxNDYuMzU0VjE0NC4yMTdIMzkzLjM3OFYxNzAuMzc4SDM5OS4yNDJWMTU1LjkwOEMzOTkuMjQyIDE1Mi4yMjMgNDAxLjg0NSAxNDkuNzQ4IDQwNS43MjMgMTQ5Ljc0OEM0MDkuNjAxIDE0OS43NDggNDExLjkgMTUyLjEwOCA0MTEuOSAxNTUuOTA4VjE2My45MTRDNDExLjkgMTY4LjE0IDQxNC4xNDQgMTcwLjM3OCA0MTguMzgxIDE3MC4zNzhINDIwLjU0NFYxNjQuNTI5SDQxOS4zMUM0MTguMjczIDE2NC41MjkgNDE3Ljc2NCAxNjQuMDIyIDQxNy43NjQgMTYyLjk4OEw0MTcuNzU3IDE2Mi45OTRaIiBmaWxsPSIjNEM2ODVEIi8+CjxwYXRoIGQ9Ik00NjkuMjk3IDE2Mi45OTRWMTM0LjM2Nkg0NjMuNDMyVjE0Ni44MTRDNDYxLjMxIDE0NC43NjUgNDU4LjM1NCAxNDMuNjAyIDQ1NS4xIDE0My42MDJDNDQ3LjgzMiAxNDMuNjAyIDQ0Mi4xMzcgMTQ5LjU1MiA0NDIuMTM3IDE1Ny4xNDZDNDQyLjEzNyAxNjQuNzM5IDQ0Ny42NzYgMTcwLjY2MiA0NTQuNzg4IDE3MUM0NTguNTAzIDE3MSA0NjEuNTY4IDE2OS43MDkgNDYzLjkyNyAxNjcuMTU5QzQ2NC44NDkgMTY5LjI1NiA0NjYuOTEgMTcwLjM4NSA0NjkuOTEzIDE3MC4zODVINDcyLjA3NlYxNjQuNTM2SDQ3MC44NDJDNDY5LjgwNSAxNjQuNTM2IDQ2OS4yOTcgMTY0LjAyOSA0NjkuMjk3IDE2Mi45OTRaTTQ1NS43MTcgMTY0Ljg0QzQ1MS4zMTcgMTY0Ljg0IDQ0OC4wMDIgMTYxLjUzNCA0NDguMDAyIDE1Ny4xNDZDNDQ4LjAwMiAxNTIuNzU3IDQ1MS4zMTcgMTQ5LjQ1MSA0NTUuNzE3IDE0OS40NTFDNDYwLjExNyAxNDkuNDUxIDQ2My40MzIgMTUyLjc1NyA0NjMuNDMyIDE1Ny4xNDZDNDYzLjQzMiAxNjEuNTM0IDQ2MC4xMTcgMTY0Ljg0IDQ1NS43MTcgMTY0Ljg0WiIgZmlsbD0iIzRDNjg1RCIvPgo8cGF0aCBkPSJNNDk4Ljc2MSAxNjEuMjdDNDk3LjMzNyAxNjMuNTM1IDQ5NC44MTUgMTY0Ljg0IDQ5MS44MzIgMTY0Ljg0QzQ4OC4wODMgMTY0Ljg0IDQ4NS4yNDIgMTYyLjgxOSA0ODQuMzI3IDE1OS42MDdINTA1LjQxMlYxNTcuMTQ2QzUwNS40MTIgMTQ5LjU1MiA0OTkuNDQ2IDE0My42MDIgNDkxLjgzMiAxNDMuNjAyQzQ4NC4yMTkgMTQzLjYwMiA0NzguMjUzIDE0OS41NTIgNDc4LjI1MyAxNTcuMTQ2QzQ3OC4yNTMgMTYwLjg5OCA0NzkuNjk3IDE2NC4zNDcgNDgyLjMxNCAxNjYuODQ4QzQ4NC43MiAxNjkuMTQ3IDQ4Ny44ODcgMTcwLjM5MSA0OTEuMjM2IDE3MC4zOTFDNDkxLjQzMiAxNzAuMzkxIDQ5MS42MjkgMTcwLjM5MSA0OTEuODMyIDE3MC4zNzhDNDk3LjkyNyAxNzAuMzc4IDUwMi45OTIgMTY3LjIwNyA1MDUuMDM5IDE2Mi4xMDJMNTA1LjU0OCAxNjAuODM3SDQ5OS4wMzlMNDk4Ljc2OCAxNjEuMjdINDk4Ljc2MVpNNDkxLjgzMiAxNDkuNDUxQzQ5NS41NDggMTQ5LjQ1MSA0OTguMzc1IDE1MS4zNTEgNDk5LjMxIDE1NC4zNzNINDg0LjdDNDg1Ljc2NCAxNTEuMTA4IDQ4OC4xNTggMTQ5LjQ1MSA0OTEuODMyIDE0OS40NTFaIiBmaWxsPSIjNEM2ODVEIi8+CjxwYXRoIGQ9Ik01NDEuMjE2IDEzNC4wNjJDNTM2LjM4OCAxMzQuMDYyIDUzMi44ODMgMTM3LjMgNTMyLjg4MyAxNDEuNzU2VjE0NC41MjhINTI4LjU2NVYxNTAuMDY2SDUzMi44ODNWMTcwLjM4NUg1MzguNzQ4VjE1MC4zNzdINTQ2LjE1OFYxNDQuODM5SDUzOC43NDhWMTQyLjM3OEM1MzguNzQ4IDE0MC43MjIgNTM5Ljg2NiAxMzkuNjA2IDU0MS41MjcgMTM5LjYwNkM1NDMuMTg4IDEzOS42MDYgNTQzLjk5NSAxNDAuMzcgNTQzLjk5NSAxNDEuNzYzVjE0Mi42ODNINTQ5LjU0OFYxNDEuNzYzQzU0OS41NDggMTM3LjMgNTQ2LjA0MyAxMzQuMDY4IDU0MS4yMTYgMTM0LjA2OFYxMzQuMDYyWiIgZmlsbD0iIzRDNjg1RCIvPgo8cGF0aCBkPSJNNTU3LjI2MyAxNjIuMzc5VjEzNC4zNjZINTUxLjM5OVYxNjIuOTk0QzU1MS4zOTkgMTY3LjQ4NCA1NTMuOTM0IDE3MC4wNCA1NTguODA5IDE3MC4zODVINTYxLjU4MlYxNjQuNTM2SDU1OS40MTlDNTU4LjA4MyAxNjQuNTM2IDU1Ny4yNTYgMTYzLjcxMSA1NTcuMjU2IDE2Mi4zNzlINTU3LjI2M1oiIGZpbGw9IiM0QzY4NUQiLz4KPHBhdGggZD0iTTU4Ny4zNDQgMTYxLjI3QzU4NS45MjEgMTYzLjUzNSA1ODMuMzk5IDE2NC44NCA1ODAuNDE2IDE2NC44NEM1NzYuNjY2IDE2NC44NCA1NzMuODI2IDE2Mi44MTkgNTcyLjkxMSAxNTkuNjA3SDU5My45OTVWMTU3LjE0NkM1OTMuOTk1IDE0OS41NTIgNTg4LjAyOSAxNDMuNjAyIDU4MC40MTYgMTQzLjYwMkM1NzIuODAyIDE0My42MDIgNTY2LjgzNiAxNDkuNTUyIDU2Ni44MzYgMTU3LjE0NkM1NjYuODM2IDE2MC44OTggNTY4LjI4IDE2NC4zNDcgNTcwLjg5NyAxNjYuODQ4QzU3My4zMDQgMTY5LjE0NyA1NzYuNDYzIDE3MC4zOTEgNTc5LjgxOSAxNzAuMzkxQzU4MC4wMTYgMTcwLjM5MSA1ODAuMjEyIDE3MC4zOTEgNTgwLjQxNiAxNzAuMzc4QzU4Ni41MTEgMTcwLjM3OCA1OTEuNTc1IDE2Ny4yMDcgNTkzLjYyMiAxNjIuMTAyTDU5NC4xMzEgMTYwLjgzN0g1ODcuNjIyTDU4Ny4zNTEgMTYxLjI3SDU4Ny4zNDRaTTU4MC40MTYgMTQ5LjQ1MUM1ODQuMTMxIDE0OS40NTEgNTg2Ljk1OCAxNTEuMzUxIDU4Ny44OTQgMTU0LjM3M0g1NzMuMjgzQzU3NC4zNDggMTUxLjEwOCA1NzYuNzQxIDE0OS40NTEgNTgwLjQxNiAxNDkuNDUxWiIgZmlsbD0iIzRDNjg1RCIvPgo8cGF0aCBkPSJNNjI1LjQ3MyAxNjIuOTk0VjE0NC4yMTdINjE5LjYwOVYxNTguOTkxQzYxOS42MDkgMTYyLjM3OSA2MTcuMDEyIDE2NC44NCA2MTMuNDMzIDE2NC44NEM2MDkuODUzIDE2NC44NCA2MDcuODczIDE2Mi42MDIgNjA3Ljg3MyAxNTguOTkxVjE0NC4yMTdINjAyLjAwOVYxNjAuMjIyQzYwMi4wMDkgMTY2LjIwNiA2MDYuMDUgMTcwLjYzNSA2MTEuODg3IDE3MC45OTNDNjE1LjI5NyAxNzAuOTkzIDYxOC4yMTkgMTY5Ljc5NiA2MjAuMjY3IDE2Ny41ODVDNjIxLjEyOCAxNjkuMDczIDYyMi44MTYgMTcwLjM3OCA2MjYuMDg0IDE3MC4zNzhINjI4LjI0NlYxNjQuNTI5SDYyNy4wMTJDNjI1Ljk3NSAxNjQuNTI5IDYyNS40NjcgMTY0LjAyMiA2MjUuNDY3IDE2Mi45ODhMNjI1LjQ3MyAxNjIuOTk0WiIgZmlsbD0iIzRDNjg1RCIvPgo8cGF0aCBkPSJNNjQxLjUyOCAxNDcuMDcxVjE0NC4yMjRINjM1LjY2M1YxNzAuMzg1SDY0MS41MjhWMTU3LjQ1N0M2NDEuNTI4IDE1Mi44MzIgNjQ0LjQwOSAxNTAuMDY2IDY0OS4yNDMgMTUwLjA2Nkg2NTAuNzg5VjE0My45MTNINjQ5LjI0M0M2NDYuMjUzIDE0My45MTMgNjQzLjU1NSAxNDUuMDQyIDY0MS41MjggMTQ3LjA3MVoiIGZpbGw9IiM0QzY4NUQiLz4KPHBhdGggZD0iTTY2Ni41MzEgMTQzLjYwMkM2NjAuODk3IDE0My42MDIgNjU2Ljk2NSAxNDcuMDE3IDY1Ni45NjUgMTUxLjkxMkM2NTYuOTY1IDE1Ny4yNDcgNjYxLjg1MyAxNTguNTk5IDY2NS43ODUgMTU5LjY4MUM2NjguOTQ1IDE2MC41NDcgNjcwLjg1NyAxNjEuMTg5IDY3MC44NTcgMTYyLjY5QzY3MC44NTcgMTY0LjM5NCA2NjguODQzIDE2NS4xNTEgNjY2Ljg0MyAxNjUuMTUxQzY2NC4zMDEgMTY1LjE1MSA2NjIuNTE4IDE2NC4wMDkgNjYyLjUxOCAxNjIuMzc5VjE2MS40NTlINjU2LjM0OFYxNjIuMzc5QzY1Ni4zNDggMTY3LjExOSA2NjAuNzI4IDE3MC42ODkgNjY2LjUzMSAxNzAuNjg5QzY3Mi4zMzUgMTcwLjY4OSA2NzYuNDA5IDE2Ny4xOTMgNjc2LjQwOSAxNjIuMzc5QzY3Ni40MDkgMTU2Ljc3NCA2NzEuMzkyIDE1NS4zMTMgNjY3LjM1OCAxNTQuMTM3QzY2NC4zNDggMTUzLjI1OCA2NjIuNTE4IDE1Mi42MjkgNjYyLjUxOCAxNTEuMjk3QzY2Mi41MTggMTQ5LjQyNCA2NjQuODM2IDE0OS4xNCA2NjYuMjE5IDE0OS4xNEM2NjcuNzE4IDE0OS4xNCA2NzAuMjMzIDE0OS40NTggNjcwLjIzMyAxNTEuNjAxVjE1Mi41MjFINjc2LjQwMlYxNTEuNjAxQzY3Ni40MDIgMTQ2LjgxNCA2NzIuNDM2IDE0My41OTUgNjY2LjUyNCAxNDMuNTk1TDY2Ni41MzEgMTQzLjYwMloiIGZpbGw9IiM0QzY4NUQiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik00MDUuNzE3IDI2Ljk1MTJDNDI3LjQxMiAyNi45NTEyIDQ0MC44OSAzOS4yMTAzIDQ0MC44OSA1OC45NDczQzQ0MC44OSA2OC40MjY5IDQzNy42OTcgNzYuMjUgNDMxLjM4NSA4Mi4xOTM0QzQyOS40ODYgODMuODU2NyA0MjcuNTQ3IDg1LjI0MjcgNDI1LjU3NCA4Ni4zNTE2QzQyNy42NTYgODguOTc1MSA0MjkuNzA0IDkyLjAyNTIgNDMxLjg3MyA5NS43MzczQzQzMi4xMjQgOTYuMTA5MiA0MzIuNDcgOTYuNzEwOCA0MzIuODE1IDk3LjMwNTdDNDMzLjA4NyA5Ny43ODU3IDQzMy4zNTggOTguMjY2MyA0MzMuNjM2IDk4LjY3ODdDNDM0LjY2NiAxMDAuMjIgNDM2LjQ5NyAxMDIuMDY1IDQzOS4zNTcgMTAyLjA2NUM0NDEuODc5IDEwMi4wNjUgNDQ0LjA1NiAxMDAuNTk5IDQ0NS4xNzUgOTguMTM3N0w0NzMuODUzIDMwLjc4NTJDNDc1LjA2NiAyOC4zNTc5IDQ3Ny4zMTEgMjYuOTUxMiA0NzkuNzkyIDI2Ljk1MTJDNDgyLjI3MyAyNi45NTEzIDQ4NC41MTcgMjguMzY0OSA0ODUuNjU2IDMwLjYyOTlMNTExLjAyNSA5MC40Njk3VjkwLjQ3NjZMNTE3Ljc5OSAxMDUuMjE3QzUxOC41MTcgMTA2LjM4NyA1MTguNjUzIDEwOC4xOTkgNTE4LjAxNiAxMDkuOTA5QzUxNy4zNzggMTExLjYyIDUxNi4xMDQgMTEyLjkzMSA1MTQuNDkgMTEzLjUyNkM1MTMuMzU4IDExNC4wNCA1MTIuMzAxIDExNC4wNDEgNTExLjg5NCAxMTQuMDQxQzUwOS4xIDExNC4wNDEgNTA2LjkyMyAxMTIuNjIgNTA1LjkzNCAxMTAuMTUyTDUwMS40MjYgOTkuNTcxM0g0NTkuNDA1TDQ1Ny42NDkgMTAzLjczNkM0NTQuNzM0IDExMC42MzMgNDQ3LjYzNiAxMTUuMjcxIDQzOS45ODEgMTE1LjI3MUM0MzMuMTIxIDExNS4yNzEgNDI2LjYwNSAxMTEuNTggNDIzLjM3OCAxMDUuODY2TDQyMy4wMzkgMTA1LjM4NkM0MjIuNDQ5IDEwNC41MzQgNDIxLjcxNyAxMDMuNDcyIDQyMS4xNTQgMTAyLjM1NkM0MTkuMzY0IDk5LjM5NDkgNDE1LjU1NCA5My4wNjY3IDQxMi4wNDkgOTEuMDQ0OUM0MTAuMjI1IDkxLjI2MTMgNDA4LjI1OSA5MS4yNjA3IDQwNi4wMjggOTEuMjYwN0g0MDAuMTVWMTA4LjUxN0M0MDAuMTUgMTEyLjE5NSAzOTcuMzcxIDExNC45NjcgMzkzLjY4MyAxMTQuOTY3QzM4OS45OTUgMTE0Ljk2NyAzODcuMjE1IDExMi4xOTUgMzg3LjIxNSAxMDguNTE3VjMzLjQwMjNDMzg3LjIxNSAyOS43MjQxIDM4OS45OTUgMjYuOTUxMiAzOTMuNjgzIDI2Ljk1MTJINDA1LjcxN1pNNDY0LjIxMiA4Ni4zNTg0SDQ5NS4zNzFMNDc5Ljc5MiA0OS42OTA0TDQ2NC4yMTIgODYuMzU4NFpNMzk5LjUzMyA3Ny43NDQxSDQwNS40MTFDNDA3LjUxMyA3Ny43NDQxIDQwOS41IDc3Ljc0NDEgNDExLjEyNyA3Ny40NzM2TDQxMS42NzYgNzcuNDMzNlY3Ny40NDA0QzQyMi4yNzkgNzUuNzQzMyA0MjcuNjQ5IDY5LjUyOTIgNDI3LjY0OSA1OC45NTQxQzQyNy42NDkgNTIuMzc1MSA0MjUuOTQ3IDQ3LjcyMjkgNDIyLjQ0MiA0NC43Mjc1QzQxOC42NDYgNDEuMjExNSA0MTMuMDk5IDM5LjU0MiA0MDUuNDExIDM5LjU0MkgzOTkuNTMzVjc3Ljc0NDFaIiBmaWxsPSIjNEM2ODVEIi8+CjxwYXRoIGQ9Ik0yMzMuMTgxIDI2Ljk1MTJDMjM2LjgwOCAyNi45NTEzIDIzOS42NDggMjkuNjQ5NCAyMzkuNjQ4IDMzLjA5MDhDMjM5LjY0OCAzNi43NjkgMjM2Ljg2OSAzOS41NDE4IDIzMy4xODEgMzkuNTQySDIwNi4wMDFWNjIuMDQzOUgyMzAuNEMyMzMuOTA1IDYyLjA0MzkgMjM2Ljg2OCA2NC45OTk0IDIzNi44NjggNjguNDk1MUMyMzYuODY4IDcyLjE3MzIgMjM0LjA4OCA3NC45NDUzIDIzMC40IDc0Ljk0NTNIMjA2LjAwMVYxMDguMjA1QzIwNi4wMDEgMTExLjg4MyAyMDMuMjIxIDExNC42NTYgMTk5LjUzMyAxMTQuNjU2QzE5NS44NDUgMTE0LjY1NiAxOTMuMDY1IDExMS44ODMgMTkzLjA2NSAxMDguMjA1VjMzLjQwMjNDMTkzLjA2NSAyOS43MjQxIDE5NS44NDUgMjYuOTUxMiAxOTkuNTMzIDI2Ljk1MTJIMjMzLjE4MVoiIGZpbGw9IiM0QzY4NUQiLz4KPHBhdGggZD0iTTY5Mi40NTcgMjYuOTUxMkM2OTYuMjY3IDI2Ljk1MTMgNjk4LjkyNSAyOS40NzM2IDY5OC45MjUgMzMuMDkwOEM2OTguOTI1IDM2LjU4NjUgNjk1Ljk2MiAzOS41NDE4IDY5Mi40NTcgMzkuNTQySDY3Ny4zMTdWMTA3LjU5QzY3Ny4zMTcgMTExLjI2OCA2NzQuNTM4IDExNC4wNDEgNjcwLjg1IDExNC4wNDFDNjY3LjE2MiAxMTQuMDQxIDY2NC4zODIgMTExLjI2OCA2NjQuMzgyIDEwNy41OVYzOS44NTI1SDY0OS4yNDNDNjQ1LjU1NSAzOS44NTI1IDY0Mi43NzUgMzcuMDgwNSA2NDIuNzc1IDMzLjQwMjNDNjQyLjc3NSAyOS45MDY2IDY0NS43MzggMjYuOTUxMiA2NDkuMjQzIDI2Ljk1MTJINjkyLjQ1N1oiIGZpbGw9IiM0QzY4NUQiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik02MDMuMjU3IDI1LjQwMzNDNjI2Ljg1NyAyNS40MDM1IDY0Ni4zNzUgNDMuODU1OCA2NDcuNjg0IDY3LjQwNjJDNjQ3LjY4NCA2OS41NDI4IDY0Ny4xMDEgNzEuMTMxOCA2NDUuOTQ4IDcyLjI4MTJDNjQ0LjU5MiA3My42MjY4IDY0Mi45OTkgNzQuMzE2NCA2NDEuMjE2IDc0LjMxNjRINTcyLjAyOUM1NzQuMjI2IDg5LjczOTUgNTg3LjQxOSAxMDEuNDM3IDYwMy4yNSAxMDEuNDM3QzYxNC40ODQgMTAxLjQzNiA2MjQuNTUyIDk1LjczNjUgNjMwLjE5MiA4Ni4xNzU4QzYzMS42NSA4My4yNDg0IDYzNS4zNzIgODIuMTkzNSA2MzguNzQ4IDgzLjg3N1Y4My44NzAxQzY0MS44NDYgODUuNDExNyA2NDIuOTExIDg5LjEyNCA2NDEuMjIzIDkyLjQ5MTJDNjMzLjI4NCAxMDYuMDM1IDYxOS4xMjEgMTE0LjAyNyA2MDMuMjU3IDExNC4wMjdDNTc4Ljc2MiAxMTQuMDI3IDU1OC44MjkgOTQuMTQxNCA1NTguODI5IDY5LjcxMTlDNTU4LjgyOSA0NS4yODI0IDU3OS42NTcgMjUuNDAzMyA2MDMuMjU3IDI1LjQwMzNaTTYwMy4yNTcgMzguMzEwNUM1ODkuMzE4IDM4LjMxMDUgNTc2Ljg4MyA0Ny45MTI5IDU3My4wOCA2MS4xMjVINjMzLjUwMUM2MjkuOTQyIDQ3LjkxMyA2MTcuNDggMzguMzEwNyA2MDMuMjU3IDM4LjMxMDVaIiBmaWxsPSIjNEM2ODVEIi8+CjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xpcC1ydWxlPSJldmVub2RkIiBkPSJNMzMxLjk0NyAyNS40MTAyQzM1Ni40NDIgMjUuNDEwNCAzNzYuMzc0IDQ0Ljk3OCAzNzYuMzc0IDY5LjQxNDFDMzc2LjM3NCA5My44NTAyIDM1Ni40NDkgMTEzLjcyOSAzMzEuOTQ3IDExMy43MjlWMTEzLjcyM0MzMDcuNDUyIDExMy43MjMgMjg3LjUyIDk0LjE0ODIgMjg3LjUyIDY5LjcxODhDMjg3LjUyIDQ1LjI4OTIgMzA3LjQ1MiAyNS40MTAyIDMzMS45NDcgMjUuNDEwMlpNMzMxLjk0NyAzOC4zMTE1QzMxNC41NzggMzguMzExNSAzMDAuNDQ4IDUyLjQwMjUgMzAwLjQ0OCA2OS43MjU2QzMwMC40NDggODcuMDQ4NiAzMTQuNTc4IDEwMS4xNCAzMzEuOTQ3IDEwMS4xNEMzNDkuMzE3IDEwMS4xMzkgMzYzLjQ0NSA4Ny4wNDg0IDM2My40NDUgNjkuNzI1NkMzNjMuNDQ1IDUyLjQwMjYgMzQ5LjMxNyAzOC4zMTE4IDMzMS45NDcgMzguMzExNVoiIGZpbGw9IiM0QzY4NUQiLz4KPHBhdGggZD0iTTU0Mi40NDIgMjMuMjU5OEM1NDQuMyAyMy4yNTk4IDU0Ni4wNSAyNC4wNTczIDU0Ny4yMjkgMjUuNDUwMkM1NDguMzAxIDI2LjcwNzggNTQ4Ljc5NSAyOC4zMTczIDU0OC42MDUgMjkuODk5NFY4OS43MzI0SDU0OC41OTlDNTQ4LjU5OSAxMDIuNjMzIDU0MC4wNyAxMTIuMzcxIDUyNy44NTkgMTEzLjQxMkw1MjcuMzE3IDExMy40MjVDNTI0LjE5OSAxMTMuNDI1IDUyMS40MzIgMTEwLjk3OCA1MjAuODkgMTA3LjczOUw1MjAuODUgMTA3LjI4NkM1MjAuODUgMTAzLjkzOSA1MjMuMjQ5IDEwMS4xMTIgNTI2LjU1MSAxMDAuNTY0QzUzMy4xMDcgOTkuODA3MiA1MzUuOTc1IDk0LjQzMjIgNTM1Ljk3NSA4OS40Mjg3VjI5LjcxQzUzNS45NzUgMjYuMTUzNiA1MzguODc2IDIzLjI1OTkgNTQyLjQ0MiAyMy4yNTk4WiIgZmlsbD0iIzRDNjg1RCIvPgo8cGF0aCBkPSJNMjU0LjE2MyAyNi45NDUzQzI1Ny42NjggMjYuOTQ1MyAyNjAuNjMxIDI5Ljg5OTggMjYwLjYzMSAzMy4zOTU1Vjk5LjU5NzdIMjg1LjAzMUMyODguNjU4IDk5LjU5NzcgMjkxLjQ5OSAxMDIuNTY2IDI5MS40OTkgMTA2LjM1M0MyOTEuNDk5IDExMC4wMzEgMjg4LjcxOSAxMTIuODAzIDI4NS4wMzEgMTEyLjgwM0gyNTQuMTYzQzI1MC40NzUgMTEyLjgwMyAyNDcuNjk1IDExMC4wMzEgMjQ3LjY5NSAxMDYuMzUzVjMzLjM5NTVDMjQ3LjY5NSAyOS43MTc0IDI1MC40NzUgMjYuOTQ1NSAyNTQuMTYzIDI2Ljk0NTNaIiBmaWxsPSIjNEM2ODVEIi8+CjxwYXRoIGQ9Ik02OTUuNTQyIDk3LjQyNzdDNzAwLjExOCA5Ny40MjggNzAzLjU2OCAxMDEuMDI0IDcwMy41NjggMTA1LjQzM0M3MDMuNTY4IDEwOS44NDEgNzAwLjExOCAxMTMuNDMxIDY5NS41NDIgMTEzLjQzMkM2OTAuOTY2IDExMy40MzIgNjg3LjUxNSAxMDkuOTk3IDY4Ny41MTUgMTA1LjQzM0M2ODcuNTE1IDEwMC44NjkgNjkwLjk2NiA5Ny40Mjc3IDY5NS41NDIgOTcuNDI3N1oiIGZpbGw9IiM3NkMxOUYiLz4KPHBhdGggZD0iTTcyNi43MTUgNzAuOTU2MUM3MzcuMDMzIDcwLjk1NjIgNzQ1LjQgNzcuNDI3MiA3NDcuMDYxIDg2LjY5MDRMNzQ3LjM4NiA4OC40OTUxSDczNy42MTZMNzM3LjI3NyA4Ny40MTk5QzczNS45MDEgODMuMDI1MiA3MzEuNzU5IDgwLjE4NTcgNzI2LjcxNSA4MC4xODU1QzcxOS44NDcgODAuMTg1NSA3MTQuNjc0IDg1LjM0NDkgNzE0LjY3NCA5Mi4xOTQzQzcxNC42NzQgOTkuMDQzNiA3MTkuODU0IDEwNC4yMDIgNzI2LjcxNSAxMDQuMjAyQzczMS43NTIgMTA0LjIwMiA3MzUuOTAxIDEwMS4zNjMgNzM3LjI3NyA5Ni45Njc4SDczNy4yODRMNzM3LjYyMyA5NS44OTI2SDc0Ny40NTNMNzQ3LjA1NCA5Ny43NTJDNzQ1LjAzMyAxMDcuMTMgNzM2Ljg2NCAxMTMuNDMyIDcyNi43MTUgMTEzLjQzMkM3MTQuNiAxMTMuNDMyIDcwNS4xMDggMTA0LjEwMSA3MDUuMTA3IDkyLjE5NDNDNzA1LjEwNyA4MC4yODcyIDcxNC42IDcwLjk1NjEgNzI2LjcxNSA3MC45NTYxWiIgZmlsbD0iIzc2QzE5RiIvPgo8cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTc3MS40NjcgNzAuOTU2MUM3ODMuNTgyIDcwLjk1NjEgNzkzLjA3NCA4MC4yODcyIDc5My4wNzQgOTIuMTk0M0M3OTMuMDc0IDEwNC4xMDEgNzgzLjU4MiAxMTMuNDMyIDc3MS40NjcgMTEzLjQzMkM3NTkuMzUyIDExMy40MzEgNzQ5Ljg2MSAxMDQuMTAxIDc0OS44NiA5Mi4xOTQzQzc0OS44NiA4MC4yODc0IDc1OS4zNTIgNzAuOTU2MyA3NzEuNDY3IDcwLjk1NjFaTTc3MS40NjcgODAuMTg1NUM3NjQuNTk5IDgwLjE4NTggNzU5LjQyNyA4NS4zNDUgNzU5LjQyNyA5Mi4xOTQzQzc1OS40MjcgOTkuMDQzNSA3NjQuNjA2IDEwNC4yMDIgNzcxLjQ2NyAxMDQuMjAyQzc3OC4zMzQgMTA0LjIwMiA3ODMuNTA4IDk5LjA0MzYgNzgzLjUwOCA5Mi4xOTQzQzc4My41MDggODUuMzQ0OSA3NzguMzM1IDgwLjE4NTUgNzcxLjQ2NyA4MC4xODU1WiIgZmlsbD0iIzc2QzE5RiIvPgo8cGF0aCBkPSJNODQ0LjkyNSA3MS44NzVDODU0LjQ5MSA3MS44NzUgODYwLjY2OCA3OC4wNDI0IDg2MC42NjggODcuNTc2MlYxMDEuNzM0Qzg2MC42NjggMTAzLjAyNiA4NjEuNTM1IDEwMy44OTEgODYyLjgzIDEwMy44OTJIODY0Ljk4NlYxMTMuMTI4SDg2MS41OUM4NTUuMTE1IDExMy4xMjggODUxLjA5NSAxMDkuMjQgODUxLjA5NSAxMDIuOTcyVjg5LjQyODdDODUxLjA5NSA4NC4zMDM1IDg0OC4xMTggODEuMTE4MyA4NDIuNzYzIDgxLjExODJDODM3LjQwNyA4MS4xMTgyIDgzMy44MDcgODQuNDU5IDgzMy44MDcgODkuNDI4N1YxMTMuMTI4SDgyNC4yNFY4OS40Mjg3QzgyNC4yNCA4NC4zMDM1IDgyMS4yNTcgODEuMTE4MiA4MTUuOTA4IDgxLjExODJDODEwLjU1OSA4MS4xMTgyIDgwNi45NTkgODQuNDU5IDgwNi45NTkgODkuNDI4N1YxMTMuMTI4SDc5OC4zMTRWNzIuODAxOEg4MDcuODgxVjc1LjQ3MjdDODEwLjgyMyA3My4xMTk3IDgxNC41NTIgNzEuODc1IDgxOC42ODggNzEuODc1QzgyNC4xOTkgNzEuODc1IDgyOC43MjIgNzQuMDkzMyA4MzEuNDYxIDc4LjEzNjdDODM0LjYyNyA3NC4wMzkzIDgzOS4yNzggNzEuODc1MSA4NDQuOTI1IDcxLjg3NVoiIGZpbGw9IiM3NkMxOUYiLz4KPHBhdGggZD0iTTE2OC45NjMgMi4xMzY2NUMxNjcuNzg0IDAuNzc3NTggMTY1Ljk4NyAwIDE2NC4wNDEgMEgxMDQuMTYzQzg0Ljg2ODEgMCA2Ni43MDUzIDcuNTE4ODYgNTMuMDE3MiAyMS4xNzA1QzM5LjMyOSAzNC44MjIxIDMxLjc5IDUyLjk0MzEgMzEuNzkgNzIuMTc5N1YxMzkuODc3QzI0LjA0MDggMTUwLjM1NyAxNi41MTUzIDE1NC44MzMgNi42MzczMSAxNTQuODMzQzMuMDQ0MDggMTU0LjgzMyAwIDE1Ny44NjIgMCAxNjEuNDUzQzAgMTY1LjIyNiAyLjg1NDI1IDE2OC4wNzIgNi42MzczMSAxNjguMDcyQzIxLjMwMTggMTY4LjA3MiAzMy4yNjExIDE2MS4wNiA0My4yMDAyIDE0Ni42NThDNDMuNzAxOSAxNDYuMDc3IDQ0LjA1NDQgMTQ1LjM4NyA0NC4yOTg1IDE0NC44NjdDNDguNjk4NSAxMzcuOTcgNTIuNTAxOSAxMzAuMzkgNTYuMTc2NSAxMjMuMDU0QzU2LjgxMzggMTIxLjc4MyA1Ny40NzE0IDEyMC4zOSA1OC4wNDc3IDExOS4xNjZDNTguMzkzNCAxMTguNDI5IDU4LjczOTIgMTE3LjY5OSA1OS4wODUgMTE2Ljk3NUg4Mi4yNTc5Qzg1Ljg1OCAxMTYuOTc1IDg4Ljg5NTMgMTEzLjk0NiA4OC44OTUzIDExMC4zNTZDODguODk1MyAxMDYuNTgzIDg2LjA0MSAxMDMuNzM2IDgyLjI1NzkgMTAzLjczNkg2Ni40NDc3Qzc2LjczOTMgODcuMzM5MSA4Ni43ODY4IDgwLjY0NTIgMTAxLjA4NSA4MC42NDUyQzEwNC42ODUgODAuNjQ1MiAxMDcuNzIyIDc3LjYxNiAxMDcuNzIyIDc0LjAyNTZDMTA3LjcyMiA3MC4yNTI3IDEwNC44NjggNjcuNDA2MSAxMDEuMDg1IDY3LjQwNjFDNjkuMjc0OCA2Ny40MDYxIDU1LjY0MDkgOTQuMTE0MiA0NC43NTk1IDExNS44MTlWNzEuODY4N0M0NC43NTk1IDU2LjE3NTEgNTAuOTIyMiA0MS4zODA4IDYyLjEwODcgMzAuMjI0MkM3My4yOTUyIDE5LjA2NzYgODguMTIyNCAxMi45MjE0IDEwMy44NjUgMTIuOTIxNEgxNTcuNDE4Vjc1Ljg3MTVDMTU3LjQxOCA5MS41NjUxIDE1MS4yNTUgMTA2LjM1MyAxNDAuMDY4IDExNy41MTZDMTI4Ljg3NSAxMjguNjczIDExNC4wNDggMTM0LjgxOSA5OC4zMTIzIDEzNC44MTlIODIuMjY0N0M3OC40ODE3IDEzNC44MTkgNzUuNjI3NCAxMzcuNjY1IDc1LjYyNzQgMTQxLjQzOEM3NS42Mjc0IDE0NS4yMTEgNzguNDgxNyAxNDguMDU4IDgyLjI2NDcgMTQ4LjA1OEg5OC4zMTIzQzExNy43MjIgMTQ4LjA1OCAxMzUuNzg0IDE0MC41MzkgMTQ5LjE1MyAxMjYuODg4QzE2Mi44NDEgMTEzLjIzNiAxNzAuMzggOTUuMTE0OSAxNzAuMzggNzUuODc4M1Y2LjgwODlDMTcwLjU3IDUuMDY0NDEgMTcwLjA3NSAzLjQwMTA3IDE2OC45NyAyLjEzNjY1SDE2OC45NjNaIiBmaWxsPSIjNzZDMTlGIi8+Cjwvc3ZnPgo=";
+  var ICONS = {
+    bouquets: '<svg viewBox="0 0 80 100" fill="none" stroke="#b08d57" stroke-width="1"><path d="M40 96V50"/><path d="M40 70 C30 66 26 58 26 52 C34 54 38 60 40 70Z"/><circle cx="40" cy="36" r="16"/><circle cx="40" cy="36" r="8"/></svg>',
+    mariages: '<svg viewBox="0 0 80 100" fill="none" stroke="#b08d57" stroke-width="1"><path d="M40 96V56"/><circle cx="30" cy="40" r="12"/><circle cx="50" cy="40" r="12"/><circle cx="40" cy="26" r="10"/></svg>',
+    deuil: '<svg viewBox="0 0 80 100" fill="none" stroke="#b08d57" stroke-width="1"><ellipse cx="40" cy="60" rx="30" ry="16"/><circle cx="30" cy="54" r="8"/><circle cx="48" cy="52" r="9"/><circle cx="40" cy="64" r="6"/></svg>',
+    plantes: '<svg viewBox="0 0 80 100" fill="none" stroke="#b08d57" stroke-width="1"><path d="M26 70h28l-4 24H30z"/><path d="M40 70 C38 52 26 44 18 42 C22 56 32 64 40 70Z"/><path d="M40 70 C42 50 54 40 62 38 C58 54 48 64 40 70Z"/><path d="M40 70V46"/></svg>',
+    route: '<svg viewBox="0 0 80 100" fill="none" stroke="#b08d57" stroke-width="1"><path d="M40 92 C40 92 16 62 16 44 C16 30 27 20 40 20 C53 20 64 30 64 44 C64 62 40 92 40 92Z"/><circle cx="40" cy="44" r="8"/></svg>',
+    memorial: '<svg viewBox="0 0 80 100" fill="none" stroke="#b08d57" stroke-width="1"><path d="M40 20V92"/><path d="M26 38H54"/><circle cx="40" cy="80" r="10"/><path d="M30 92h20"/></svg>',
+    mesure: '<svg viewBox="0 0 80 100" fill="none" stroke="#b08d57" stroke-width="1"><path d="M22 88 L58 30"/><circle cx="58" cy="30" r="6"/><path d="M40 96V60"/><circle cx="34" cy="50" r="9"/><circle cx="48" cy="56" r="7"/></svg>',
+    avis: '<svg viewBox="0 0 80 100" fill="none" stroke="#b08d57" stroke-width="1"><path d="M40 28 L46 42 L61 43 L49 53 L53 68 L40 60 L27 68 L31 53 L19 43 L34 42Z"/></svg>',
+    contact: '<svg viewBox="0 0 80 100" fill="none" stroke="#b08d57" stroke-width="1"><rect x="18" y="34" width="44" height="32"/><path d="M18 34 L40 52 L62 34"/></svg>'
+  };
+
+  var REVIEWS = [
+    { q: "Somptueuse composition florale pour le mariage de ma fille, des fleurs très fraîches, un joli sens artistique tant au niveau des couleurs que des formes.", a: "Avis client · Mariage" },
+    { q: "J'ai commandé une composition pour un deuil, en urgence, Valérie a été parfaite, disponible, gentille, polie…", a: "Avis client · Deuil" }
+  ];
+
+  var CREATIONS = ["bouquets", "mariages", "deuil", "compositions", "plantes", "noel"];
+  var CATALOG = {"MAR": [["MAR-01", "Bouquets de mariée"], ["MAR-02", "Bouquets de mariée"], ["MAR-03", "Bouquets de mariée"], ["MAR-04", "Bouquets de mariée"], ["MAR-05", "Bouquets de mariée"], ["MAR-06", "Bouquets de mariée"], ["MAR-07", "Bouquets de mariée"], ["MAR-08", "Bouquets de mariée"], ["MAR-09", "Bouquets de mariée"], ["MAR-10", "Capots de voiture"], ["MAR-11", "Capots de voiture"], ["MAR-12", "Capots de voiture"], ["MAR-13", "Capots de voiture"], ["MAR-14", "Capots de voiture"], ["MAR-15", "Capots de voiture"], ["MAR-16", "Capots de voiture"], ["MAR-17", "Capots de voiture"], ["MAR-18", "Capots de voiture"], ["MAR-19", "Capots de voiture"], ["MAR-20", "Capots de voiture"], ["MAR-21", "Capots de voiture"], ["MAR-22", "Bracelets et boutonnières"], ["MAR-23", "Bracelets et boutonnières"], ["MAR-24", "Bracelets et boutonnières"], ["MAR-25", "Bracelets et boutonnières"], ["MAR-26", "Bracelets et boutonnières"], ["MAR-27", "Bracelets et boutonnières"], ["MAR-28", "Bracelets et boutonnières"], ["MAR-29", "Bracelets et boutonnières"], ["MAR-30", "Bracelets et boutonnières"], ["MAR-31", "Bracelets et boutonnières"], ["MAR-32", "Bracelets et boutonnières"], ["MAR-33", "Décoration"], ["MAR-34", "Décoration"], ["MAR-35", "Décoration"], ["MAR-36", "Décoration"], ["MAR-37", "Décoration"], ["MAR-38", "Décoration"], ["MAR-39", "Décoration"], ["MAR-40", "Décoration"], ["MAR-41", "Décoration"], ["MAR-42", "Décoration"], ["MAR-43", "Décoration"], ["MAR-44", "Décoration"], ["MAR-45", "Décoration"], ["MAR-46", "Décoration"], ["MAR-47", "Décoration"], ["MAR-48", "Décoration"], ["MAR-49", "Décoration"], ["MAR-50", "Décoration"], ["MAR-51", "Décoration"], ["MAR-52", "Décoration"], ["MAR-53", "Décoration"], ["MAR-54", "Décoration"], ["MAR-55", "Décoration"], ["MAR-56", "Décoration"], ["MAR-57", "Décoration"], ["MAR-58", "Décoration"], ["MAR-59", "Décoration"], ["MAR-60", "Décoration"], ["MAR-61", "Décoration"]], "DEU": [["DEU-01", "Cœurs"], ["DEU-02", "Cœurs"], ["DEU-03", "Cœurs"], ["DEU-04", "Cœurs"], ["DEU-05", "Cœurs"], ["DEU-06", "Cœurs"], ["DEU-07", "Cœurs"], ["DEU-08", "Cœurs"], ["DEU-09", "Cœurs"], ["DEU-10", "Cœurs"], ["DEU-11", "Cœurs"], ["DEU-12", "Cœurs"], ["DEU-13", "Croix"], ["DEU-14", "Croix"], ["DEU-15", "Croix"], ["DEU-16", "Croix"], ["DEU-17", "Croix"], ["DEU-18", "Croix"], ["DEU-19", "Croix"], ["DEU-20", "Couronnes"], ["DEU-21", "Couronnes"], ["DEU-22", "Couronnes"], ["DEU-23", "Couronnes"], ["DEU-24", "Couronnes"], ["DEU-25", "Couronnes"], ["DEU-26", "Couronnes"], ["DEU-27", "Couronnes"], ["DEU-28", "Coussins"], ["DEU-29", "Coussins"], ["DEU-30", "Coussins"], ["DEU-31", "Coussins"], ["DEU-32", "Coussins"], ["DEU-33", "Gerbes et dessus de cercueil"], ["DEU-34", "Gerbes et dessus de cercueil"], ["DEU-35", "Gerbes et dessus de cercueil"], ["DEU-36", "Gerbes et dessus de cercueil"], ["DEU-37", "Gerbes et dessus de cercueil"], ["DEU-38", "Gerbes et dessus de cercueil"], ["DEU-39", "Gerbes et dessus de cercueil"], ["DEU-40", "Gerbes et dessus de cercueil"], ["DEU-41", "Gerbes et dessus de cercueil"], ["DEU-42", "Gerbes et dessus de cercueil"], ["DEU-43", "Gerbes et dessus de cercueil"], ["DEU-44", "Gerbes et dessus de cercueil"], ["DEU-45", "Gerbes et dessus de cercueil"], ["DEU-46", "Gerbes et dessus de cercueil"], ["DEU-47", "Gerbes et dessus de cercueil"], ["DEU-48", "Gerbes et dessus de cercueil"], ["DEU-49", "Gerbes et dessus de cercueil"], ["DEU-50", "Gerbes et dessus de cercueil"]], "BOU": [["BOU-01", ""], ["BOU-02", ""], ["BOU-03", ""], ["BOU-04", ""], ["BOU-05", ""], ["BOU-06", ""], ["BOU-07", ""], ["BOU-08", ""], ["BOU-09", ""], ["BOU-10", ""], ["BOU-11", ""], ["BOU-12", ""], ["BOU-13", ""], ["BOU-14", ""], ["BOU-15", ""], ["BOU-16", ""], ["BOU-17", ""], ["BOU-18", ""], ["BOU-19", ""], ["BOU-20", ""], ["BOU-21", ""], ["BOU-22", ""], ["BOU-23", ""], ["BOU-24", ""], ["BOU-25", ""], ["BOU-26", ""], ["BOU-27", ""], ["BOU-28", ""], ["BOU-29", ""], ["BOU-30", ""], ["BOU-31", ""], ["BOU-32", ""], ["BOU-33", ""], ["BOU-34", ""], ["BOU-35", ""], ["BOU-36", ""]], "COM": [["COM-01", ""], ["COM-02", ""], ["COM-03", ""], ["COM-04", ""], ["COM-05", ""], ["COM-06", ""], ["COM-07", ""], ["COM-08", ""], ["COM-09", ""], ["COM-10", ""], ["COM-11", ""], ["COM-12", ""], ["COM-13", ""], ["COM-14", ""], ["COM-15", ""], ["COM-16", ""], ["COM-17", ""], ["COM-18", ""], ["COM-19", ""], ["COM-20", ""], ["COM-21", ""], ["COM-22", ""], ["COM-23", ""], ["COM-24", ""], ["COM-25", ""], ["COM-26", ""], ["COM-27", ""], ["COM-28", ""], ["COM-29", ""], ["COM-30", ""]], "PLA": [["PLA-01", ""], ["PLA-02", ""], ["PLA-03", ""], ["PLA-04", ""], ["PLA-05", ""], ["PLA-06", ""], ["PLA-07", ""], ["PLA-08", ""], ["PLA-09", ""], ["PLA-10", ""], ["PLA-11", ""], ["PLA-12", ""], ["PLA-13", ""], ["PLA-14", ""], ["PLA-15", ""], ["PLA-16", ""], ["PLA-17", ""], ["PLA-18", ""], ["PLA-19", ""], ["PLA-20", ""], ["PLA-21", ""], ["PLA-22", ""], ["PLA-23", ""]], "NOE": [["NOE-01", ""], ["NOE-02", ""], ["NOE-03", ""], ["NOE-04", ""], ["NOE-05", ""], ["NOE-06", ""], ["NOE-07", ""], ["NOE-08", ""], ["NOE-09", ""], ["NOE-10", ""], ["NOE-11", ""], ["NOE-12", ""], ["NOE-13", ""], ["NOE-14", ""], ["NOE-15", ""], ["NOE-16", ""], ["NOE-17", ""], ["NOE-18", ""], ["NOE-19", ""], ["NOE-20", ""], ["NOE-21", ""], ["NOE-22", ""], ["NOE-23", ""], ["NOE-24", ""], ["NOE-25", ""], ["NOE-26", ""], ["NOE-27", ""]]};
+  var HERO_PHOTO = { avis: "BOU-01-t.jpg", contact: "boutique-6.jpg", livraison: "livraison-t.jpg", "cimetiere-americain": "cimetiere-t.jpg", "sur-mesure": ["MAR-34-t.jpg", "MAR-37.jpg"], ceremonies: ["ceremonie-1-t.jpg", "ceremonie-2.jpg"], fleurissement: ["pepiniere-1-t.jpg", "pepiniere-2.jpg"] };
+  var COVER_HOME = { compositions: "COM-05-c.jpg", plantes: "PLA-03-c.jpg" };
+  var COVER = { bouquets: "BOU-04", mariages: "MAR-35", deuil: "DEU-15", compositions: "COM-03", plantes: "plantes-cover", noel: "NOE-04" };
+
+  var PAGES = {
+    bouquets: {
+      group: "creations", crumb: "Créations", eyebrow: "Créations · I.", icon: "bouquets", cat: "BOU",
+      title: "Bouquets <em>de saison</em>", short: "Bouquets",
+      teaser: "Pour offrir, remercier, célébrer ou simplement faire plaisir.",
+      lead: "Ronds, champêtres ou plus structurés, nos bouquets sont composés à la main avec les fleurs de la semaine, selon l'occasion et vos couleurs préférées.",
+      listTitle: "Pour chaque occasion",
+      list: [
+        ["Anniversaire", "Un bouquet coloré et généreux, à offrir ou à faire livrer."],
+        ["Remerciements", "Une attention délicate pour dire merci autrement."],
+        ["Naissance", "Des tons doux pour accueillir un nouveau-né."],
+        ["Fêtes du calendrier", "Saint-Valentin, fête des mères, fête des grands-mères."],
+        ["Pour le plaisir", "Un bouquet de saison pour fleurir la maison."]
+      ],
+      aside: ["Arrivages réguliers", "De nouvelles fleurs coupées arrivent en boutique plusieurs fois par semaine. Passez les découvrir, ou appelez pour réserver votre bouquet."]
+    },
+    mariages: {
+      group: "creations", crumb: "Créations", eyebrow: "Créations · II.", icon: "mariages", cat: "MAR",
+      title: "Mariages <em>& cérémonies</em>", short: "Mariages",
+      teaser: "Bouquet de mariée, boutonnières, décoration de salle et d'église.",
+      lead: "Le jour J, les fleurs racontent votre histoire. Flora'Val imagine avec vous un ensemble harmonieux, du bouquet de la mariée à la décoration des tables.",
+      listTitle: "Ce que nous réalisons",
+      list: [
+        ["Bouquet de mariée", "Composé selon votre robe, votre thème et vos fleurs préférées."],
+        ["Boutonnières & cortège", "Pour le marié, les témoins et les demoiselles d'honneur."],
+        ["Décoration de cérémonie", "Église, mairie ou cérémonie laïque."],
+        ["Centres de table", "Des compositions assorties pour la salle de réception."],
+        ["Voiture des mariés", "Une décoration florale élégante et bien fixée."]
+      ],
+      aside: ["Réservez tôt", "Pour un mariage, prenez contact plusieurs mois à l'avance : un premier échange permet de définir le style, les couleurs et le budget."]
+    },
+    deuil: {
+      group: "creations", crumb: "Créations", eyebrow: "Créations · III.", icon: "deuil", cat: "DEU",
+      title: "Deuil <em>& hommages</em>", short: "Deuil & hommages",
+      teaser: "Gerbes, couronnes et compositions pour accompagner les familles avec délicatesse.",
+      lead: "Dans les moments difficiles, Flora'Val vous accompagne avec écoute et discrétion. Les commandes urgentes sont prises en charge, et les fleurs peuvent être livrées au funérarium, à l'église ou au cimetière.",
+      listTitle: "Compositions de deuil",
+      list: [
+        ["Gerbes", "Classiques ou plus modernes, avec ruban personnalisé."],
+        ["Couronnes", "Un hommage traditionnel et durable."],
+        ["Coussins & cœurs", "Des formes symboliques pour un dernier message."],
+        ["Dessus de cercueil", "Une composition réalisée en accord avec la famille."],
+        ["Plantes & fleurs pour la tombe", "Pour la Toussaint ou tout au long de l'année."]
+      ],
+      aside: ["Commande urgente", "Appelez directement le <a href='tel:+33631643444'>06 31 64 34 44</a> : nous ferons le nécessaire pour que les fleurs soient prêtes à temps. Vous êtes loin ? Le règlement peut se faire à distance par carte, grâce à un lien de paiement sécurisé envoyé par SMS."]
+    },
+    compositions: {
+      group: "creations", crumb: "Créations", eyebrow: "Créations · IV.", icon: "plantes", cat: "COM",
+      title: "Compositions <em>& créations</em>", short: "Compositions",
+      teaser: "Coupes fleuries, centres de table et créations fantaisie pour toutes les occasions.",
+      lead: "Une composition se pose et se garde : sur une table, un buffet, un bureau. Gâteaux de fleurs pour un anniversaire, coupes de saison, créations autour d'une bouteille : chaque pièce est imaginée pour l'occasion.",
+      listTitle: "Pour chaque occasion",
+      list: [
+        ["Anniversaires", "Gâteaux de fleurs et compositions colorées pour fêter un moment."],
+        ["Centres de table", "Pour un repas de famille, une réception ou une communion."],
+        ["Créations de saison", "Au fil de l'année : printemps, automne, courges et pommes de pin…"],
+        ["Cadeaux fleuris", "Une bouteille, une tasse ou un coffret habillés de fleurs."]
+      ],
+      aside: ["Une idée de cadeau ?", "Donnez-nous l'occasion, les couleurs et le budget : nous imaginons une composition unique."]
+    },
+    noel: {
+      group: "creations", crumb: "Créations", eyebrow: "Créations · VI.", icon: "plantes", cat: "NOE",
+      title: "Noël <em>& fêtes</em>", short: "Noël & fêtes",
+      teaser: "Centres de table aux bougies, couronnes de l'Avent et décorations de porte.",
+      lead: "Pour les fêtes de fin d'année, la boutique se pare de sapin, de bougies et de rouge. Centres de table, couronnes et compositions d'hiver, à offrir ou à garder pour la maison.",
+      listTitle: "Pour les fêtes",
+      list: [
+        ["Centres de table de fête", "Bougies, sapin, roses rouges et touches dorées."],
+        ["Couronnes de l'Avent", "Quatre bougies pour attendre Noël."],
+        ["Couronnes de porte", "Pour accueillir vos invités dès l'entrée."],
+        ["Compositions d'hiver", "Poinsettias, hellébores et plantes de saison."]
+      ],
+      aside: ["En boutique ou sur commande", "Des couronnes et centres de table vous attendent en boutique tout au long de la saison. Vous avez une idée précise ou une grande quantité ? Pensez à commander quelques jours avant."]
+    },
+    plantes: {
+      group: "creations", crumb: "Créations", eyebrow: "Créations · V.", icon: "plantes", cat: "PLA",
+      title: "Plantes <em>fleuries</em>", short: "Plantes",
+      teaser: "Plantes fleuries, orchidées et coupes de plantes, à offrir ou à garder.",
+      lead: "Pour celles et ceux qui préfèrent un cadeau qui dure : plantes fleuries de saison et compositions en coupe, à offrir ou à garder.",
+      listTitle: "En boutique",
+      list: [
+        ["Plantes fleuries", "Selon la saison : orchidées, azalées, hortensias, cyclamens…"],
+        ["Compositions en coupe", "Plusieurs plantes assemblées dans un joli contenant."],
+        ["Plantes d'extérieur", "Pour la terrasse, le jardin ou le cimetière."],
+        ["Conseils d'entretien", "Nous vous expliquons comment en prendre soin."]
+      ],
+      aside: ["Arrivages réguliers", "De nouvelles plantes fleuries arrivent en boutique tout au long de la semaine, avec les fleurs coupées."]
+    },
+    fleurissement: {
+      group: "creations", crumb: "Créations", eyebrow: "Créations · Pépinière", icon: "plantes",
+      title: "Fleurissement <em>& pépinière</em>", short: "Fleurissement & pépinière",
+      lead: "Au printemps et à l'automne, Flora'Val se transforme en petite pépinière : plants de massif, plantes de saison et vivaces pour fleurir votre maison, votre jardin ou votre commune.",
+      listTitle: "Pour les particuliers et les communes",
+      list: [
+        ["Plants de massif", "Géraniums, surfinias, bégonias, impatiens… pour vos massifs, balcons et suspensions."],
+        ["Plantes de saison", "Bruyères, chrysanthèmes, pensées et cyclamens à l'automne."],
+        ["Vivaces et terreau", "Des vivaces qui reviennent chaque année, et le terreau pour bien les installer."],
+        ["Jardinières composées", "Prêtes à poser, composées selon votre exposition et vos couleurs."],
+        ["Remplir vos jardinières", "Apportez vos jardinières et vos bacs : nous les garnissons pour vous."],
+        ["Commandes pour communes", "Plants en quantité pour les massifs, jardinières et ronds-points de la commune."]
+      ],
+      gallery: [["Au printemps", ["pep-g1.jpg","pep-g2.jpg","pep-g3.jpg","pep-g4.jpg"]], ["À l'automne", ["pep-g5.jpg","pep-g6.jpg","pep-g7.jpg","pep-g8.jpg"]]],
+      aside: ["Deux saisons de pépinière", "Printemps d'avril à juin, automne de septembre à novembre. Pour les grandes quantités, passez commande à l'avance au <a href='tel:+33631643444'>06 31 64 34 44</a>, par SMS ou sur Messenger."]
+    },
+    livraison: {
+      group: "services", crumb: "Services", eyebrow: "Services", icon: "route", map: true,
+      title: "Livraison <em>dans un large périmètre</em>", short: "Livraison",
+      lead: "Depuis Baâlon, Flora'Val livre vos fleurs dans un rayon d'environ 25 km, du Nord meusien jusqu'en Belgique. Partenaire Florajet depuis la création, la boutique fait aussi livrer partout en France et à l'étranger.",
+      listTitle: "Où livrons-nous ?",
+      list: [
+        ["Baâlon et les villages voisins", "Mouzay, Brouennes, Lamouilly, Quincy-Landzécourt, Juvigny-sur-Loison…"],
+        ["Stenay et la vallée de la Meuse", "Laneuville, Cesse, Martincourt, Inor, jusqu'à Mouzon."],
+        ["Montmédy et le Pays de la Chiers", "Ainsi que Louppy-sur-Loison, Jametz et Marville."],
+        ["Dun-sur-Meuse et l'Argonne", "Jusqu'à Romagne-sous-Montfaucon et son cimetière américain."],
+        ["Damvillers et le secteur de Marville", "Delut, Dombras, Peuvillers, Merles-sur-Loison, Mangiennes…"],
+        ["Mouzon, Carignan et le sud des Ardennes", "Beaumont-en-Argonne, Yoncq, Douzy, Pure…"],
+        ["En Belgique", "Virton, Torgny, Meix-devant-Virton, Gérouville, Florenville…"],
+        ["Au-delà de 25 km", "Partout en France et à l'étranger, grâce au réseau Florajet."]
+      ],
+      aside: ["Tarifs et disponibilités", "Le tarif de livraison dépend de la commune : il vous est indiqué à la commande. Pour connaître les disponibilités, appelez la boutique. Vous habitez loin ? Commandez par téléphone, SMS ou Messenger, nous livrons vos proches."]
+    },
+    "cimetiere-americain": {
+      group: "services", crumb: "Services", eyebrow: "Meuse-Argonne", icon: "memorial",
+      title: "Cimetière américain <em>de Meuse-Argonne</em>", short: "Cimetière américain",
+      lead: "Flora'Val fait partie des fleuristes locaux recommandés par l'American Battle Monuments Commission pour déposer des fleurs au cimetière américain de Romagne-sous-Montfaucon.",
+      prose: [
+        "Familles, descendants et associations peuvent commander des fleurs pour honorer la mémoire d'un soldat inhumé au cimetière. Flora'Val prépare la composition et la fait déposer pour vous.",
+        "Pour commander, indiquez le nom du soldat, la date souhaitée et le type de composition. Les détails se fixent par téléphone, SMS ou Messenger, et le règlement se fait à distance par carte, grâce à un lien de paiement sécurisé envoyé par SMS."
+      ],
+      en: "English spoken. Flora'Val delivers flowers to the Meuse-Argonne American Cemetery on behalf of families abroad. Please call or text +33 6 31 64 34 44, or send a message on Facebook Messenger (Flora 'Val), with the soldier's name, the preferred date and the type of arrangement. Payment is made remotely by card, through a secure payment link sent to your phone.",
+      aside: ["Recommended by ABMC", "Flora'Val is listed by the American Battle Monuments Commission as a local florist offering deliveries to the Meuse-Argonne American Cemetery."]
+    },
+    "ceremonies": {
+      group: "services", crumb: "Services", eyebrow: "Services", icon: "memorial",
+      title: "Communes <em>& cérémonies</em>", short: "Communes & cérémonies",
+      lead: "Mairies, associations d'anciens combattants, écoles, entreprises : Flora'Val compose vos gerbes et coussins pour les commémorations et les grands moments de la vie de la commune.",
+      listTitle: "Ce que nous préparons pour vous",
+      list: [
+        ["Commémorations", "8 mai, 14 juillet, 11 novembre, Libération, souvenir des déportés…"],
+        ["Gerbes et coussins tricolores", "Bleu, blanc, rouge, ou aux couleurs de votre choix."],
+        ["Ruban personnalisé", "Au nom de la commune, de l'association ou de l'entreprise."],
+        ["Dépôt au monument", "Livraison au monument aux morts avant la cérémonie."],
+        ["Inaugurations et fleurissement", "Gerbes pour vos inaugurations ; plants et jardinières sur notre page <a href=\"#fleurissement\">Fleurissement & pépinière</a>."]
+      ],
+      gallery: [["Prêtes pour les commémorations", ["tricolore-6-t.jpg","tricolore-7-t.jpg"], 2], ["Nos compositions tricolores", ["tricolore-1-t.jpg","tricolore-2-t.jpg","tricolore-3-t.jpg","tricolore-4-t.jpg","tricolore-5-t.jpg"], 5]],
+      galleryTitle: "Bleu, blanc, <em>rouge</em>", galleryEyebrow: "Nos réalisations",
+      aside: ["Pensez à commander tôt", "Pour les grandes commémorations, passez commande quelques jours à l'avance au <a href='tel:+33631643444'>06 31 64 34 44</a>, par SMS ou sur Messenger."]
+    },
+    "sur-mesure": {
+      group: "services", crumb: "Services", eyebrow: "Services", icon: "mesure",
+      title: "Commande <em>sur mesure</em>", short: "Sur mesure",
+      lead: "Une idée précise, une couleur, une fleur fétiche, un événement particulier ? Chaque création peut être imaginée spécialement pour vous.",
+      listTitle: "Pour bien préparer votre demande",
+      list: [
+        ["L'occasion et la date", "Pour quel moment, et pour quand."],
+        ["Le style", "Champêtre, élégant, coloré, tout en blanc…"],
+        ["Les couleurs", "Celles que vous aimez, ou celles à éviter."],
+        ["Le budget", "La composition est adaptée à votre budget."],
+        ["Retrait ou livraison", "À la boutique, ou livré à l'adresse de votre choix."]
+      ],
+      aside: ["Événements & entreprises", "Inaugurations, réceptions, décoration de vitrine ou d'accueil : parlons-en par téléphone."]
+    },
+    avis: { group: "maison", crumb: "La maison", short: "Avis clients" },
+    contact: { group: "maison", crumb: "La maison", short: "Horaires & contact" },
+    "mentions-legales": { group: "maison", crumb: "La maison", short: "Mentions légales" }
+  };
+
+  function esc(s) { return s; }
+
+  function reviewsHTML() {
+    return REVIEWS.map(function (r) {
+      return '<figure class="review"><blockquote>' + r.q + '</blockquote><figcaption>' + r.a + '</figcaption></figure>';
+    }).join("");
+  }
+
+  function crumbs(p) {
+    return '<p class="crumbs"><a href="#accueil">Accueil</a> · ' + p.crumb + ' · ' + p.short + '</p>';
+  }
+
+  function othersHTML(slug) {
+    var p = PAGES[slug];
+    var sibs = Object.keys(PAGES).filter(function (k) { return k !== slug && PAGES[k].group === p.group; });
+    return '<div class="others">' + sibs.map(function (k) { return '<a class="chip" href="#' + k + '">' + PAGES[k].short + '</a>'; }).join("") + '</div>';
+  }
+
+  function contactBlock() {
+    return '<div class="contact"><div>' +
+      '<div class="c-line"><span class="c-label">Téléphone</span><span class="c-value"><a href="tel:+33631643444">06 31 64 34 44</a></span><div class="c-actions"><button class="mini" type="button" data-copy="06 31 64 34 44">Copier</button></div></div>' +
+      '<div class="c-line"><span class="c-label">SMS</span><span class="c-value"><a href="sms:+33631643444">06 31 64 34 44</a></span><div class="c-actions"><span class="mini" style="border:0;cursor:default">Commandes par appel, SMS ou Messenger</span></div></div>' +
+      '<div class="c-line"><span class="c-label">Messenger</span><span class="c-value"><a href="https://m.me/flora.val.baalon">Flora \'Val sur Facebook</a></span><div class="c-actions"><a class="mini" href="https://m.me/flora.val.baalon">Écrire sur Messenger</a></div></div>' +
+      '<div class="c-line"><span class="c-label">Paiement</span><span class="c-value">En boutique, ou à distance par carte</span><div class="c-actions"><span class="mini" style="border:0;cursor:default">Lien de paiement sécurisé envoyé par SMS</span></div></div>' +
+      '<div class="c-line"><span class="c-label">Boutique</span><span class="c-value">2 rue de Villers, 55700 Baâlon</span><div class="c-actions"><a class="mini" href="https://www.google.com/maps/dir/?api=1&amp;destination=2+rue+de+Villers+55700+Ba%C3%A2lon">Itinéraire</a><a class="mini" href="https://www.facebook.com/flora.val.baalon">Page Facebook</a></div></div>' +
+      '</div><div class="hours"><h3>Horaires</h3><table>' +
+      '<tr><th scope="row">Lundi</th><td>Fermé</td></tr>' +
+      '<tr><th scope="row">Mardi – samedi</th><td>9 h – 12 h · 14 h – 18 h 30</td></tr>' +
+      '<tr><th scope="row">Dimanche</th><td>9 h – 12 h</td></tr>' +
+      '</table><p class="note">Arrivages réguliers de fleurs coupées et de plantes fleuries tout au long de la semaine.</p></div></div>';
+  }
+
+  function pageHero(slug, p, title, lead, icon) {
+    return '<div class="page-hero"><div class="wrap grid"><div>' + crumbs(p) +
+      '<p class="eyebrow">' + (p.eyebrow || p.crumb) + '</p><h1>' + title + '</h1>' +
+      '<p class="lead">' + lead + '</p>' +
+      '<div class="actions"><a class="btn btn-gold" href="tel:+33631643444">Commander · 06 31 64 34 44</a><a class="btn btn-line" href="#contact">Horaires & contact</a></div>' +
+      '</div>' + (p.cat && COVER[slug] ? '<div class="arch photo"><img class="ph" src="img/' + COVER[slug] + '-t.jpg" alt=""></div>' : HERO_PHOTO[slug] ? (Array.isArray(HERO_PHOTO[slug]) ? '<div class="maison-pics hero-duo"><div class="arch photo"><img class="ph" src="img/' + HERO_PHOTO[slug][0] + '" alt=""></div><figure class="inset"><img src="img/' + HERO_PHOTO[slug][1] + '" alt=""></figure></div>' : '<div class="arch photo"><img class="ph" src="img/' + HERO_PHOTO[slug] + '" alt=""></div>') : '<div class="arch" aria-hidden="true">' + ICONS[icon] + '</div>') + '</div></div>';
+  }
+
+  // Carte de la zone de livraison — positions relevées sur carte (km depuis Baâlon : est, nord)
+  var PX = 22.5, W = 1200, H = 1200, OX = 600, OY = 600, R = 25;
+  function pt(dx, dy) { return [OX + dx * PX, OY - dy * PX]; }
+  var PLACES = [
+    // nom, est (km), nord (km), 1 = ville, 2 = Belgique — relevés sur Plans
+    ["Stenay", -3.8, 0.45, 1], ["Montmédy", 8.96, 3.43, 1], ["Dun-sur-Meuse", -3.9, -11.2, 1],
+    ["Mouzon", -11.6, 12.75, 1], ["Carignan", -5.3, 15.5, 1], ["Sedan", -20.9, 23.25, 1],
+    ["Marville", 15.35, -3.67, 1], ["Longuyon", 25.57, -4.50, 1], ["Damvillers", 11.33, -15.76, 1],
+    ["Romagne-sous-Montfaucon", -11.0, -16.8, 1], ["Buzancy", -20.23, -6.47, 1], ["Grandpré", -26.18, -15.66, 1],
+    ["Virton", 20.61, 8.77, 1, 2], ["Florenville", 4.98, 22.85, 1, 2],
+    // Autour de Baâlon
+    ["Mouzay", -1.7, -2.8], ["Wiseppe", -4.8, -3.4], ["Beaufort-en-Argonne", -8.95, -1.66],
+    ["Laneuville-sur-Meuse", -5.44, 0.87], ["Cesse", -4.07, 2.66], ["Luzy-Saint-Martin", -4.22, 4.39],
+    ["Martincourt-sur-Meuse", -5.63, 5.28], ["Inor", -5.67, 6.43], ["Pouilly-sur-Meuse", -9.42, 5.79],
+    ["Moulins-Saint-Hubert", -8.22, 9.97], ["Malandry", -3.19, 9.83], ["Olizy-sur-Chiers", -1.32, 7.67],
+    ["Lamouilly", 0.26, 6.03], ["Bièvres", 1.71, 7.56], ["Margut", 1.24, 10.44], ["Mogues", 2.57, 17.9],
+    ["Brouennes", 1.07, 3.21], ["Chauvency-le-Château", 4.98, 3.33], ["Chauvency-Saint-Hubert", 3.94, 5.25],
+    ["Quincy-Landzécourt", 4.15, 0.68], ["Thonne-le-Thil", 7.8, 9.1], ["Avioth", 10.65, 8.51], ["Breux", 10.51, 10.34],
+    ["Iré-le-Sec", 10.49, -1.27], ["Velosnes", 12.2, 1.1], ["Écouviez", 15.19, 4.28], ["Allondrelle-la-Malmaison", 22.9, 2.47],
+    ["Juvigny-sur-Loison", 7.0, -2.3], ["Louppy-sur-Loison", 7.73, -5.2], ["Jametz", 9.85, -6.2],
+    ["Halles-sous-les-Côtes", -8.5, -3.95], ["Montigny-devant-Sassey", -6.25, -6.0], ["Mont-devant-Sassey", -5.22, -8.3],
+    ["Lion-devant-Dun", -0.84, -8.34], ["Murvaux", 1.05, -9.9], ["Brandeville", 4.4, -10.35],
+    ["Tailly", -10.9, -5.65], ["Nouart", -13.4, -5.05], ["Villers-devant-Dun", -9.2, -10.0],
+    // Est et sud : Marville, Damvillers
+    ["Petit-Failly", 17.83, -5.16], ["Grand-Failly", 19.08, -7.3], ["Colmey", 22.3, -3.26],
+    ["Delut", 13.36, -8.69], ["Dombras", 15.33, -10.2], ["Merles-sur-Loison", 16.89, -11.72],
+    ["Peuvillers", 10.8, -12.73], ["Saint-Laurent-sur-Othain", 20.43, -10.04], ["Mangiennes", 20.2, -14.4],
+    ["Billy-sous-Mangiennes", 23.6, -16.8], ["Loison", 26.3, -19.1], ["Duzey", 27.7, -13.7],
+    ["Romagne-sous-les-Côtes", 16.2, -17.6], ["Moirey-Flabas-Crépion", 11.6, -19.3], ["Azannes-et-Soumazannes", 16.0, -21.2],
+    // Vallée de la Meuse vers le sud
+    ["Liny-devant-Dun", -3.03, -14.3], ["Brieulles-sur-Meuse", -4.22, -16.6], ["Vilosnes-Haraumont", -0.53, -17.17],
+    ["Sivry-sur-Meuse", 2.0, -18.05], ["Dannevoux", -0.9, -20.0], ["Consenvoye", 3.55, -22.5],
+    ["Montfaucon-d'Argonne", -7.64, -23.53], ["Bantheville", -10.6, -14.5], ["Chatel-Chéhéry", -20.4, -22.1],
+    // Ouest et nord
+    ["Beaumont-en-Argonne", -12.98, 5.6], ["Sommauthe", -18.29, 0.57], ["Harricourt", -21.9, -5.8],
+    ["Brieulles-sur-Bar", -27.4, -1.04], ["Stonne", -22.24, 6.58], ["La Besace", -19.08, 7.49], ["Yoncq", -15.97, 8.6],
+    ["Raucourt-et-Flaba", -20.0, 12.52], ["Pure", -4.67, 20.0], ["Douzy", -14.4, 20.1], ["Donchery", -25.76, 22.49],
+    // Belgique
+    ["Torgny", 16.43, 2.17, 0, 2], ["Dampicourt", 17.92, 7.44, 0, 2], ["Thonne-la-Long", 12.84, 8.03, 0, 2],
+    ["Sommethonne", 14.49, 9.7, 0, 2], ["Robelmont", 18.85, 11.72, 0, 2], ["Meix-devant-Virton", 16.87, 12.77, 0, 2],
+    ["Gérouville", 13.04, 14.16, 0, 2], ["Èthe", 24.1, 9.9, 0, 2], ["Abbaye d'Orval", 8.0, 16.4, 0, 2], ["Rulles", 22.43, 25.08, 0, 2]
+  ];
+  var MEUSE = [[2.6, -24], [2.17, -21.3], [1.84, -18.1], [-1.5, -17.2], [-4.3, -16.7], [-4.14, -11.33], [-3.5, -8.0], [-2.7, -4.43], [-2.82, -1.95], [-3.19, 0.22], [-4.27, 2.14], [-4.93, 5.02], [-5.47, 6.11], [-6.43, 6.83], [-7.87, 6.71], [-10.4, 6.1], [-11.0, 9.5], [-11.55, 12.69], [-14, 17], [-18, 21], [-21, 23.5], [-25, 26]];
+  var BORDER = [[-8.19, 25.0], [-5.28, 22.27], [1.84, 22.59], [6.38, 18.54], [5.08, 13.69], [7.67, 15.63], [11.23, 13.69], [13.5, 11.1], [15.28, 8.51], [14.47, 6.89], [16.08, 5.28], [14.79, 3.33], [16.41, 1.07], [18.99, 2.36], [22.56, 4.3], [26.44, 2.36], [29.68, 7.22], [33, 6]];
+
+  function line(points) {
+    return points.map(function (p, i) { var q = pt(p[0], p[1]); return (i ? "L" : "M") + q[0].toFixed(1) + " " + q[1].toFixed(1); }).join(" ");
+  }
+
+  function mapSVG() {
+    var boxes = [];
+    function hit(b) {
+      if (b[0] < 4 || b[2] > W - 4 || b[1] < 4 || b[3] > H - 4) return true;
+      for (var i = 0; i < boxes.length; i++) { var o = boxes[i]; if (b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]) return true; }
+      return false;
+    }
+    var s = '<svg class="map" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-labelledby="map-title map-desc">' +
+      '<title id="map-title">Zone de livraison de Flora\'Val</title>' +
+      '<desc id="map-desc">Carte des communes livrées autour de Baâlon, dans un rayon d\'environ 25 km, en Meuse, dans les Ardennes et en Belgique : Stenay, Montmédy, Dun-sur-Meuse, Mouzon, Carignan, Marville, Damvillers, Virton et les villages voisins.</desc>' +
+      '<rect width="' + W + '" height="' + H + '" fill="#fbf3f3"/>' +
+      '<defs><radialGradient id="zone" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ecc9cd" stop-opacity=".8"/><stop offset="100%" stop-color="#ecc9cd" stop-opacity=".12"/></radialGradient></defs>' +
+      '<circle cx="' + OX + '" cy="' + OY + '" r="' + (R * PX) + '" fill="url(#zone)"/>' +
+      '<circle cx="' + OX + '" cy="' + OY + '" r="' + (R * PX) + '" fill="none" stroke="#b08d57" stroke-width="2"/>';
+    var zx = 28, zy = H - 28;
+    s += '<text x="' + zx + '" y="' + zy + '" class="m-zone">Zone de livraison · 25 km</text>';
+    boxes.push([zx - 4, zy - 18, zx + 300, zy + 6]);
+    [10, 20].forEach(function (k) {
+      var kx = OX + k * PX * 0.7071 + 6, ky = OY + k * PX * 0.7071 + 6;
+      s += '<circle cx="' + OX + '" cy="' + OY + '" r="' + (k * PX) + '" fill="none" stroke="#b08d57" stroke-width="1.2" stroke-dasharray="4 6" opacity=".7"/>' +
+        '<text x="' + kx + '" y="' + ky + '" class="m-km">' + k + ' km</text>';
+      boxes.push([kx - 2, ky - 13, kx + 46, ky + 4]);
+    });
+    s += '<path d="' + line(BORDER) + '" fill="none" stroke="#7a6a6b" stroke-width="1.3" stroke-dasharray="8 4 2 4" opacity=".7"/>';
+    var bl = pt(11.5, 20.5), fr = pt(19, -1.5);
+    s += '<text x="' + bl[0] + '" y="' + bl[1] + '" class="m-country">Belgique</text>';
+    s += '<text x="' + fr[0] + '" y="' + fr[1] + '" class="m-country">France</text>';
+    boxes.push([bl[0], bl[1] - 14, bl[0] + 130, bl[1] + 4], [fr[0], fr[1] - 14, fr[0] + 100, fr[1] + 4]);
+    s += '<path d="' + line(MEUSE) + '" fill="none" stroke="#c7d7e3" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>';
+    var rl = pt(-3.2, -13.0);
+    s += '<text x="' + rl[0] + '" y="' + rl[1] + '" class="m-river">la Meuse</text>';
+    boxes.push([rl[0], rl[1] - 16, rl[0] + 70, rl[1] + 4]);
+
+    // Baâlon en premier
+    boxes.push([OX - 30, OY - 30, OX + 30, OY + 30]);
+    var hb = [OX - 30, OY + 30, OX + 58, OY + 66];
+    boxes.push(hb);
+    var IN = PLACES.filter(function (v) { return Math.sqrt(v[1] * v[1] + v[2] * v[2]) <= R + 0.8; });
+    IN.forEach(function (v) { var q = pt(v[1], v[2]), r = v[3] === 1 ? 5.5 : 3.5; boxes.push([q[0] - r, q[1] - r, q[0] + r, q[1] + r]); });
+
+    var dots = "", labels = "";
+    var ordered = IN.slice().sort(function (p, q) {
+      var tp = p[3] === 1 ? 0 : 1, tq = q[3] === 1 ? 0 : 1;
+      if (tp !== tq) return tp - tq;
+      return (p[1] * p[1] + p[2] * p[2]) - (q[1] * q[1] + q[2] * q[2]);
+    });
+    ordered.forEach(function (v) {
+      var q = pt(v[1], v[2]), big = v[3] === 1, be = v[4] === 2;
+      var fs = big ? 24 : 15, w = v[0].length * fs * (big ? 0.47 : 0.53), h = fs;
+      dots += '<circle cx="' + q[0].toFixed(1) + '" cy="' + q[1].toFixed(1) + '" r="' + (big ? 5.5 : 3.5) + '" fill="' + (be ? "#b08d57" : big ? "#3b2f30" : "#7a6a6b") + '"/>';
+      var x = q[0], y = q[1];
+      var cands = [
+        ["start", x + 10, y + fs * 0.35, [x + 9, y - h * 0.6, x + 11 + w, y + h * 0.45]],
+        ["end", x - 10, y + fs * 0.35, [x - 11 - w, y - h * 0.6, x - 9, y + h * 0.45]],
+        ["middle", x, y - 10, [x - w / 2, y - 10 - h * 0.8, x + w / 2, y - 7]],
+        ["middle", x, y + fs + 6, [x - w / 2, y + 7, x + w / 2, y + fs + 9]],
+        ["start", x + 8, y - 9, [x + 7, y - 9 - h * 0.8, x + 9 + w, y - 6]],
+        ["start", x + 8, y + fs + 4, [x + 7, y + 5, x + 9 + w, y + fs + 7]],
+        ["end", x - 8, y - 9, [x - 9 - w, y - 9 - h * 0.8, x - 7, y - 6]],
+        ["end", x - 8, y + fs + 4, [x - 9 - w, y + 5, x - 7, y + fs + 7]],
+        ["start", x + 6, y - 24, [x + 5, y - 24 - h * 0.8, x + 7 + w, y - 21]],
+        ["end", x - 6, y - 24, [x - 7 - w, y - 24 - h * 0.8, x - 5, y - 21]],
+        ["start", x + 6, y + fs + 18, [x + 5, y + 19, x + 7 + w, y + fs + 21]],
+        ["end", x - 6, y + fs + 18, [x - 7 - w, y + 19, x - 5, y + fs + 21]]
+      ];
+      var c = null;
+      for (var i = 0; i < cands.length; i++) { if (!hit(cands[i][3])) { c = cands[i]; break; } }
+      if (!c) c = cands[0];
+      boxes.push(c[3]);
+      labels += '<text x="' + c[1].toFixed(1) + '" y="' + c[2].toFixed(1) + '" text-anchor="' + c[0] + '" class="' + (big ? (be ? "m-town m-be" : "m-town") : be ? "m-vil m-be" : "m-vil") + '">' + v[0] + '</text>';
+    });
+    s += dots + labels;
+
+    s += '<circle cx="' + OX + '" cy="' + OY + '" r="28" fill="#fffdfc" stroke="#a85d6e" stroke-width="2"/>' +
+      '<text x="' + OX + '" y="' + (OY + 7) + '" text-anchor="middle" class="m-mono">FV</text>' +
+      '<text x="' + (OX + 14) + '" y="' + (OY + 60) + '" text-anchor="middle" class="m-home">Baâlon</text>';
+    var vd = pt(5.5, -26);
+    s += '<text x="' + vd[0].toFixed(1) + '" y="' + vd[1].toFixed(1) + '" class="m-vil" text-anchor="middle">↓ Verdun</text>';
+    s += '<g transform="translate(' + (W - 44) + ' 50)"><path d="M0 18 L0 -18 M-8 -8 L0 -18 L8 -8" stroke="#b08d57" stroke-width="1.4" fill="none"/><text y="38" text-anchor="middle" class="m-km">N</text></g>';
+    s += '</svg>';
+    return s;
+  }
+
+  function catalogHTML(code) {
+    var items = CATALOG[code];
+    var subs = [];
+    items.forEach(function (it) { if (it[1] && subs.indexOf(it[1]) < 0) subs.push(it[1]); });
+    var chips = subs.length ? '<div class="chips" role="group" aria-label="Filtrer le catalogue"><button type="button" data-filter="" aria-pressed="true">Tout voir</button>' +
+      subs.map(function (s) { return '<button type="button" data-filter="' + s + '" aria-pressed="false">' + s + '</button>'; }).join("") + '</div>' : '';
+    return '<section class="blush" id="catalogue"><div class="wrap">' +
+      '<div class="cat-intro"><div><p class="eyebrow">Catalogue · ' + items.length + ' modèles</p><h2 style="font-size:clamp(2.2rem,4.4vw,3.4rem)">Nos réalisations <em>en images</em></h2></div>' + chips + '</div>' +
+      '<div class="grid-cat" data-code="' + code + '">' + items.map(function (it, i) {
+        return '<button type="button" class="tile" data-i="' + i + '" data-sub="' + it[1] + '" aria-label="Voir le modèle ' + it[0] + '"><img loading="lazy" decoding="async" src="img/' + it[0] + '-t.jpg" alt="Création Flora\'Val, référence ' + it[0] + '"><span class="ref">' + it[0] + '</span></button>';
+      }).join("") + '</div>' +
+      '<p class="cat-note">Chaque création est unique : ces modèles servent d\'inspiration. Citez la référence par téléphone, SMS ou Messenger, et nous l\'adaptons à vos couleurs, à la saison et à votre budget.</p>' +
+      '</div></section>';
+  }
+
+  // Visionneuse
+  var lb = document.createElement("div");
+  lb.className = "lb"; lb.setAttribute("role", "dialog"); lb.setAttribute("aria-modal", "true"); lb.setAttribute("aria-label", "Modèle du catalogue");
+  lb.innerHTML = '<button class="lb-close" type="button" aria-label="Fermer">×</button><button class="lb-nav lb-prev" type="button" aria-label="Modèle précédent">‹</button><button class="lb-nav lb-next" type="button" aria-label="Modèle suivant">›</button>' +
+    '<div class="lb-box"><div class="lb-img"><img alt=""></div><div class="lb-side"><span class="lb-sub"></span><span class="lb-ref"></span>' +
+    '<p>Ce modèle vous plaît ? Envoyez-nous sa référence : nous l\'adaptons à vos couleurs, à la saison et à votre budget.</p>' +
+    '<a class="btn btn-gold lb-sms" href="#">Demander ce modèle par SMS</a><a class="btn btn-line" href="tel:+33631643444">Appeler · 06 31 64 34 44</a>' +
+    '<a class="link" href="https://m.me/flora.val.baalon" style="align-self:flex-start">Ou écrire sur Messenger</a></div></div>';
+  document.body.appendChild(lb);
+  var lbState = { code: null, list: [], i: 0 };
+  function lbShow() {
+    var it = lbState.list[lbState.i];
+    lb.querySelector(".lb-img img").src = "img/" + it[0] + ".jpg";
+    lb.querySelector(".lb-img img").alt = "Création Flora'Val, référence " + it[0];
+    lb.querySelector(".lb-ref").textContent = it[0];
+    lb.querySelector(".lb-sub").textContent = it[1] || PAGES[Object.keys(PAGES).filter(function (k) { return PAGES[k].cat === lbState.code; })[0]].short;
+    lb.querySelector(".lb-sms").href = "sms:+33631643444?&body=" + encodeURIComponent("Bonjour, je suis intéressé(e) par le modèle " + it[0] + " vu sur votre site.");
+  }
+  function lbOpen(code, list, i) { lbState = { code: code, list: list, i: i }; lbShow(); lb.classList.add("open"); document.body.style.overflow = "hidden"; lb.querySelector(".lb-close").focus(); }
+  function lbClose() { lb.classList.remove("open"); document.body.style.overflow = ""; }
+  function lbMove(d) { lbState.i = (lbState.i + d + lbState.list.length) % lbState.list.length; lbShow(); }
+  lb.querySelector(".lb-close").addEventListener("click", lbClose);
+  lb.querySelector(".lb-prev").addEventListener("click", function () { lbMove(-1); });
+  lb.querySelector(".lb-next").addEventListener("click", function () { lbMove(1); });
+  lb.addEventListener("click", function (e) { if (e.target === lb) lbClose(); });
+  document.addEventListener("keydown", function (e) {
+    if (!lb.classList.contains("open")) return;
+    if (e.key === "Escape") lbClose(); else if (e.key === "ArrowLeft") lbMove(-1); else if (e.key === "ArrowRight") lbMove(1);
+  });
+  document.addEventListener("click", function (e) {
+    var t = e.target.closest(".tile");
+    if (t) {
+      var grid = t.closest(".grid-cat"), code = grid.getAttribute("data-code");
+      var visible = Array.prototype.filter.call(grid.querySelectorAll(".tile"), function (x) { return !x.hidden; });
+      var list = visible.map(function (x) { return CATALOG[code][+x.getAttribute("data-i")]; });
+      lbOpen(code, list, visible.indexOf(t));
+      return;
+    }
+    var f = e.target.closest(".chips button");
+    if (f) {
+      var val = f.getAttribute("data-filter");
+      f.parentNode.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", String(b === f)); });
+      document.querySelectorAll(".grid-cat .tile").forEach(function (x) { x.hidden = !!val && x.getAttribute("data-sub") !== val; });
+    }
+  });
+
+  function renderPage(slug) {
+    var p = PAGES[slug];
+    var html = "";
+    if (slug === "avis") {
+      html = pageHero(slug, p, "Ils nous ont <em>fait confiance</em>", "Flora'Val est recommandé par 100 % des 16 clients qui ont laissé un avis sur Facebook.", "avis") +
+        '<section><div class="wrap"><div class="head"><div><p class="eyebrow">Témoignages</p><h2>Paroles <em>de clients</em></h2></div><div class="score-row"><span class="score">100 %</span><p>de recommandations<br>sur 16 avis Facebook</p></div></div>' +
+        '<div class="reviews">' + reviewsHTML() + '</div>' +
+        '<p style="margin:48px 0 0;display:flex;gap:28px;flex-wrap:wrap;align-items:center"><a class="btn btn-gold btn-sm" href="https://g.page/r/CdFERcegHSTVEAE/review" target="_blank" rel="noopener">Laisser un avis Google</a><a class="link" href="https://g.page/r/CdFERcegHSTVEAE" target="_blank" rel="noopener">Voir notre fiche Google</a><a class="link" href="https://www.facebook.com/flora.val.baalon/reviews">Avis sur Facebook</a></p></div></section>';
+    } else if (slug === "contact") {
+      html = pageHero(slug, p, "Horaires <em>& contact</em>", "Pour une commande ou un devis, appelez Flora'Val ou envoyez un SMS au <a href='tel:+33631643444'>06 31 64 34 44</a>. Vous pouvez aussi nous écrire sur Messenger.", "contact") +
+        '<section><div class="wrap">' + contactBlock() + '</div></section>';
+    } else if (slug === "mentions-legales") {
+      var L = [
+        ["Éditeur du site", "Flora'Val, nom commercial de Valérie Bodson, entrepreneur individuel<br>2 rue de Villers, 55700 Baâlon, France<br>SIRET : 825 179 971 00015<br>TVA intracommunautaire : FR15825179971<br>Téléphone : <a href='tel:+33631643444'>06 31 64 34 44</a><br>Email : floraval@sfr.fr"],
+        ["Directrice de la publication", "Valérie Bodson"],
+        ["Hébergement", "Anthropic, PBC (service claude.ai), San Francisco, Californie, États-Unis."],
+        ["Propriété intellectuelle", "L'ensemble des contenus de ce site (textes, photographies des créations, logo) est la propriété de Flora'Val. Toute reproduction, même partielle, est interdite sans autorisation préalable. Le logo Florajet est reproduit avec l'accord de Florajet."],
+        ["Données personnelles", "Ce site ne comporte aucun formulaire et ne collecte aucune donnée personnelle. Les informations que vous transmettez par téléphone, SMS ou Messenger servent uniquement au traitement de votre commande et ne sont jamais cédées à des tiers. Conformément au RGPD, vous pouvez demander l'accès, la rectification ou la suppression de vos données en contactant Flora'Val aux coordonnées ci-dessus."],
+        ["Cookies", "Ce site n'utilise aucun cookie de suivi ni de mesure d'audience."]
+      ];
+      html = '<div class="page-hero"><div class="wrap"><p class="crumbs"><a href="#accueil">Accueil</a> · La maison · Mentions légales</p><p class="eyebrow">Informations légales</p><h1>Mentions <em>légales</em></h1></div></div>' +
+        '<section><div class="wrap legal-page">' + L.map(function (x) { return '<div class="legal-item"><h3>' + x[0] + '</h3><p>' + x[1] + '</p></div>'; }).join("") + '</div></section>';
+    } else {
+      var body = "";
+      if (p.prose) {
+        body = '<div class="prose">' + p.prose.map(function (t) { return '<p>' + t + '</p>'; }).join("") + (p.en ? '<p class="en-block">' + p.en + '</p>' : '') + '</div>';
+      } else {
+        body = '<div><p class="eyebrow">' + p.listTitle + '</p><ul class="list">' +
+          p.list.map(function (l) { return '<li><div><b>' + l[0] + '</b><span>' + l[1] + '</span></div></li>'; }).join("") + '</ul></div>';
+      }
+      var mapSection = p.map ?
+        '<section class="blush"><div class="wrap"><div class="head"><div><p class="eyebrow">Zone de livraison</p><h2>Un large périmètre <em>autour de Baâlon</em></h2></div>' +
+        '<p>Flora\'Val livre directement dans un rayon d\'environ 25 km autour de la boutique, Belgique comprise. Au-delà, le réseau Florajet prend le relais. Votre village n\'apparaît pas ? Appelez-nous.</p></div>' +
+        '<figure class="map-wrap">' + mapSVG() + '<figcaption>Zone de livraison d\'environ 25 km autour de Baâlon · repères à 10 et 20 km</figcaption></figure></div></section>' : '';
+      var florajet = p.map ?
+        '<section><div class="wrap fj">' +
+          '<div class="fj-badge"><span class="fj-since">Depuis la création</span><img class="fj-logo" src="' + FJ_LOGO + '" alt="Florajet"><span class="fj-sub">Fleuriste partenaire</span></div>' +
+          '<div><p class="eyebrow">Réseau Florajet</p><h2>Partenaire Florajet <em>depuis la création</em></h2>' +
+          '<p class="muted" style="margin:22px 0 0;max-width:34em">Depuis l\'ouverture de la boutique, Flora\'Val fait partie du réseau de fleuristes Florajet. Vos envois ne s\'arrêtent donc pas à notre zone de livraison.</p>' +
+          '<ul class="list" style="margin-top:22px">' +
+            '<li><div><b>Faire livrer partout en France et à l\'étranger</b><span>Passez commande chez Flora\'Val : un fleuriste du réseau, proche du destinataire, compose et livre le bouquet.</span></div></li>' +
+            '<li><div><b>Un seul interlocuteur, même pour un envoi lointain</b><span>Pour faire livrer loin de chez vous, passez simplement par Flora\'Val : nous transmettons votre commande au réseau Florajet et nous occupons de tout.</span></div></li>' +
+          '</ul></div></div></section>' : '';
+      var catalogue = p.cat ? catalogHTML(p.cat) : '';
+      var gallery = p.gallery ? '<section style="padding-top:0"><div class="wrap"><p class="eyebrow">' + (p.galleryEyebrow || 'Nos étalages') + '</p><h2 class="gal-h">' + (p.galleryTitle || 'La pépinière <em>en images</em>') + '</h2>' +
+        p.gallery.map(function (g) { return '<h3 class="gal-t">' + g[0] + '</h3><div class="gal' + (g[2] ? ' gal-' + g[2] : '') + '">' + g[1].map(function (f) { return '<div class="gal-i"><img loading="lazy" src="img/' + f + '" alt="' + g[0] + ' chez Flora\'Val"></div>'; }).join('') + '</div>'; }).join('') +
+        '</div></section>' : '';
+      html = pageHero(slug, p, p.title, p.lead, p.icon) + catalogue + mapSection + florajet +
+        '<section><div class="wrap cols">' + body +
+        '<aside class="aside-card"><p class="eyebrow">À savoir</p><h3>' + p.aside[0] + '</h3><p>' + p.aside[1] + '</p><a class="btn btn-gold btn-sm" href="tel:+33631643444">Appeler · 06 31 64 34 44</a></aside>' +
+        '</div></section>' + gallery +
+        '<section class="blush" style="padding:64px 0"><div class="wrap"><p class="eyebrow">Voir aussi</p>' + othersHTML(slug) + '</div></section>';
+    }
+    return html;
+  }
+
+  // Accueil : collection et avis
+  document.getElementById("home-collection").innerHTML = CREATIONS.map(function (k, i) {
+    var p = PAGES[k];
+    return '<a class="item" href="#' + k + '"><div class="arch photo"><img class="ph" loading="lazy" src="img/' + (COVER_HOME[k] || COVER[k] + '-t.jpg') + '" alt=""></div>' +
+      '<span class="num">' + ["I.", "II.", "III.", "IV.", "V.", "VI."][i] + '</span><h3>' + p.short + '</h3><p>' + p.teaser + '</p><span class="go">Voir le catalogue · ' + CATALOG[p.cat].length + ' modèles</span></a>';
+  }).join("");
+  document.querySelectorAll("[data-reviews]").forEach(function (el) { el.innerHTML = reviewsHTML(); });
+  document.querySelectorAll("img[data-fj]").forEach(function (el) { el.src = FJ_LOGO; });
+
+  // Routeur
+  var home = document.querySelector('[data-view="accueil"]');
+  var page = document.querySelector('[data-view="page"]');
+  var baseTitle = "Flora'Val, fleuriste à Baâlon";
+
+  function route() {
+    var slug = (location.hash || "#accueil").slice(1);
+    closeAll(); lbClose(); document.body.classList.remove("nav-open");
+    document.querySelector(".burger").setAttribute("aria-expanded", "false");
+    if (PAGES[slug]) {
+      page.innerHTML = renderPage(slug);
+      page.hidden = false; home.hidden = true;
+      document.title = PAGES[slug].short + " · Flora'Val";
+    } else {
+      page.hidden = true; home.hidden = false; slug = "accueil";
+      document.title = baseTitle;
+    }
+    // état actif du menu
+    document.querySelectorAll(".menu .active").forEach(function (el) { el.classList.remove("active"); });
+    if (slug === "accueil") { document.querySelector('[data-nav="accueil"]').classList.add("active"); }
+    else {
+      var g = document.querySelector('[data-group="' + PAGES[slug].group + '"]'); if (g) g.classList.add("active");
+      var a = document.querySelector('.drop a[href="#' + slug + '"]'); if (a) a.classList.add("active");
+    }
+    window.scrollTo(0, 0);
+    // carte de livraison : centrée sur Baâlon quand l'écran est trop étroit
+    requestAnimationFrame(function () { document.querySelectorAll(".map-wrap").forEach(function (w) { w.scrollLeft = (w.scrollWidth - w.clientWidth) / 2; }); });
+  }
+
+  // Menus déroulants
+  var groups = document.querySelectorAll(".menu > li > button");
+  function closeAll(except) {
+    groups.forEach(function (b) { if (b !== except) { b.parentNode.classList.remove("open"); b.setAttribute("aria-expanded", "false"); } });
+  }
+  groups.forEach(function (b) {
+    b.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var li = b.parentNode, open = !li.classList.contains("open");
+      closeAll(b); li.classList.toggle("open", open); b.setAttribute("aria-expanded", String(open));
+    });
+  });
+  document.addEventListener("click", function (e) { if (!e.target.closest(".menu")) closeAll(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeAll(); });
+
+  // Menu mobile
+  var burger = document.querySelector(".burger");
+  burger.addEventListener("click", function () {
+    var open = !document.body.classList.contains("nav-open");
+    var hb = document.querySelector("header.site").getBoundingClientRect().bottom, nm = document.querySelector("nav.main");
+    nm.style.top = hb + "px"; nm.style.height = "calc(100dvh - " + hb + "px)";
+    document.body.classList.toggle("nav-open", open);
+    burger.setAttribute("aria-expanded", String(open));
+    burger.setAttribute("aria-label", open ? "Fermer le menu" : "Ouvrir le menu");
+  });
+
+  // Copier
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest("button[data-copy]"); if (!btn) return;
+    var original = btn.textContent, text = btn.getAttribute("data-copy");
+    var done = function (m) { btn.textContent = m; setTimeout(function () { btn.textContent = original; }, 1800); };
+    try { navigator.clipboard.writeText(text).then(function () { done("Copié"); }, function () { done(text); }); } catch (err) { done(text); }
+  });
+
+  window.addEventListener("hashchange", route);
+  route();
+})();
+
+  // Itinéraire : Plans sur iPhone/iPad, Google Maps ailleurs
+  (function () {
+    var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    if (!ios) return;
+    function fix() { document.querySelectorAll('a[href*="google.com/maps/dir"]').forEach(function (a) { a.href = "https://maps.apple.com/?daddr=2+rue+de+Villers,+55700+Ba%C3%A2lon&dirflg=d"; }); }
+    fix(); window.addEventListener("hashchange", function () { setTimeout(fix, 50); });
+  })();
+
+  // Bandeau des fêtes : fermable, reste fermé pendant la visite
+  (function () {
+    var bar = document.getElementById("fetes"); if (!bar) return;
+    try { if (sessionStorage.getItem("fetesClosed")) bar.classList.add("hidden"); } catch (e) {}
+    bar.querySelector(".f-x").addEventListener("click", function () { bar.classList.add("hidden"); try { sessionStorage.setItem("fetesClosed", "1"); } catch (e) {} });
+  })();
+</script>
+</body>
+</html>
