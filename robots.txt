@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://floraval.fr/sitemap.xml
